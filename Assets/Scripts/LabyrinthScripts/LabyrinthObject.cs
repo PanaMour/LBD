@@ -31,11 +31,25 @@ public class LabyrinthObject : NetworkBehaviour
 
     // While any attack waits on a trap answer, no other attack (or End Turn)
     // is accepted, so battles can't pile up on the same target.
+    // Also true while a start-of-turn trap (Honey Snare) question is waiting
+    // for its owner's answer: the game holds still either way.
     public static bool AnyAttackAwaitingTrap()
     {
+        if (PlayerManager.StartOfTurnTrapPending || PlayerManager.TrapRevealInProgress) return true;
         foreach (LabyrinthObject m in FindObjectsOfType<LabyrinthObject>())
             if (m.awaitingTrapAnswer) return true;
         return false;
+    }
+
+    // Server: the attacker's "opponent is deciding" message can go (the trap
+    // was activated and is being shown), but the attack stays paused.
+    public void ServerHideTrapWaitMessage()
+    {
+        if (connectionToClient != null && connectionToClient.identity != null)
+        {
+            PlayerManager owner = connectionToClient.identity.GetComponent<PlayerManager>();
+            if (owner != null) owner.TargetShowWaitingForTrap(connectionToClient, false);
+        }
     }
 
     // Server: the trap question has been answered; resume and drop the

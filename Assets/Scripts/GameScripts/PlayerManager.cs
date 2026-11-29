@@ -75,6 +75,45 @@ public class PlayerManager : NetworkBehaviour
     // once-per-turn and tribute rules. Only until the end of that turn, and
     // not once the card has gone to the hand instead.
     static readonly HashSet<uint> serverPickupSummons = new HashSet<uint>();
+    // Start-of-turn traps (Honey Snare) whose owner hasn't answered yet: the
+    // game waits for them, so the player whose turn it is can't act first.
+    static readonly HashSet<uint> serverStartTrapPrompts = new HashSet<uint>();
+    public static bool StartOfTurnTrapPending => serverStartTrapPrompts.Count > 0;
+
+    // Card announcements (CardAnnouncement): each card is shown once. While an
+    // activated trap is being shown, the game holds still.
+    static readonly HashSet<uint> serverAnnounced = new HashSet<uint>();
+    static float serverTrapRevealUntil;
+    public static bool TrapRevealInProgress => NetworkServer.active && Time.time < serverTrapRevealUntil;
+    const float TrapRevealTime = 1.7f;
+
+    public void ServerAnnounce(GameObject card)
+    {
+        if (!NetworkServer.active || card == null) return;
+        if (!serverAnnounced.Add(card.GetComponent<NetworkIdentity>().netId)) return;
+        if (card.GetComponent<ThisAction>() != null) serverTrapRevealUntil = Time.time + TrapRevealTime;
+        RpcAnnounceCard(card);
+    }
+
+    [ClientRpc]
+    void RpcAnnounceCard(GameObject card)
+    {
+        // hasAuthority: this PlayerManager is this screen's own player
+        CardAnnouncement.Show(card, hasAuthority);
+    }
+
+    // An attack answered by a trap: the battle waits until the trap has been
+    // shown, so the announcement doesn't hide the fight.
+    IEnumerator ResolveAfterReveal(LabyrinthObject attacker, GameObject defender, int trapId, GameObject trapCard)
+    {
+        yield return new WaitForSeconds(TrapRevealTime);
+        if (attacker != null)
+        {
+            attacker.ServerEndTrapPause();
+            if (defender != null) attacker.ServerResolveAttack(defender, true, trapId);
+        }
+        if (trapCard != null) RpcShowCard(trapCard, "PlayerDestroyed", 0);
+    }
 
     static void ServerResetMatchBookkeeping()
     {
@@ -83,6 +122,9 @@ public class PlayerManager : NetworkBehaviour
         serverResolvedMagic.Clear();
         serverPositionChanged.Clear();
         serverPickupSummons.Clear();
+        serverStartTrapPrompts.Clear();
+        serverAnnounced.Clear();
+        serverTrapRevealUntil = 0f;
     }
 
     // ---- Rematch: once both players ask, the host restarts its game and the
@@ -138,7 +180,7 @@ public class PlayerManager : NetworkBehaviour
     string ServerTurnProblem()
     {
         if (GameManager.IsGameOver) return "the game is over";
-        if (LabyrinthObject.AnyAttackAwaitingTrap()) return "an attack is waiting on a trap answer";
+        if (LabyrinthObject.AnyAttackAwaitingTrap()) return "waiting on a trap answer";
         bool callerIsHost = connectionToClient == NetworkServer.localConnection;
         if (callerIsHost != serverHostHasTurn) return "it is not this player's turn";
         return null;
@@ -258,6 +300,7 @@ public class PlayerManager : NetworkBehaviour
         // The opponent's hand: spread out along the top of the screen like
         // your own hand is along the bottom.
         if (EnemyArea != null && EnemyArea.GetComponent<HandLayout>() == null) EnemyArea.AddComponent<HandLayout>();
+        HoneyGround.Ensure(); // honey on the floor while Honey Snare is active
         PlayerYard = GameObject.Find("PlayerYard");
         EnemyYard = GameObject.Find("EnemyYard");
 
@@ -1441,6 +1484,7 @@ public class PlayerManager : NetworkBehaviour
             if (data != null && data.drawXcards > 0) serverSpellDraws += data.drawXcards;
         }
         RpcShowCard(card, "Played",index);
+        if (spell != null) ServerAnnounce(card);
     }
 
     public static Magic MagicData(int id)
@@ -1864,6 +1908,7 @@ public class PlayerManager : NetworkBehaviour
         serverPositionChanged.Clear();
         RpcGMChangeTurn(serverHostHasTurn, serverTurnNumber);
 
+        serverStartTrapPrompts.Clear();
         ThisAction[] allActions = FindObjectsOfType<ThisAction>();
         foreach (ThisAction action in allActions)
         {
@@ -1873,8 +1918,24 @@ public class PlayerManager : NetworkBehaviour
                     NetworkIdentity trapIdentity = action.GetComponent<NetworkIdentity>();
                     PlayerManager ownerPM = trapIdentity.connectionToClient.identity.GetComponent<PlayerManager>();
 
-                    if (ownerPM != null)
+                    CpuPlayer cpu = ownerPM != null ? ownerPM.GetComponent<CpuPlayer>() : null;
+                    if (cpu != null)
                     {
+                        // The CPU decides for itself, and only at the start of
+                        // its opponent's turn (it would only freeze itself on its own).
+                        if (serverHostHasTurn && cpu.WantsHoneySnare())
+                        {
+                            Debug.Log("[CPU] Activates Honey Snare.");
+                            ownerPM.ServerAnswerTrapPrompt(true, action.gameObject, null, null);
+                        }
+                    }
+                    else if (ownerPM != null)
+                    {
+                        // Hold the game until they answer; the other player
+                        // sees the "deciding whether to activate a trap" box.
+                        serverStartTrapPrompts.Add(trapIdentity.netId);
+                        foreach (PlayerManager other in FindObjectsOfType<PlayerManager>())
+                            if (other != ownerPM && !other.IsCpu) other.TargetShowWaitingForTrap(other.connectionToClient, true);
                         ownerPM.TargetAskActivateTrap(trapIdentity.connectionToClient, action.gameObject, null, null);
                     }
                 }
@@ -2906,6 +2967,7 @@ public class PlayerManager : NetworkBehaviour
             return;
         }
         serverResolvedMagic.Add(magicCard.GetComponent<NetworkIdentity>().netId);
+        ServerAnnounce(magicCard); // (an equip dragged onto a monster skips the "played" step)
         magicScript.lastTargetedMonster = monsterScript.card;
 
         switch (magicScript.targetType)
@@ -3440,6 +3502,15 @@ public class PlayerManager : NetworkBehaviour
     public void ServerAnswerTrapPrompt(bool wantsToActivate, GameObject trapCard, GameObject attacker, GameObject defender)
     {
         if (!NetworkServer.active) return;
+
+        // A start-of-turn question answered: the game can carry on.
+        if (attacker == null && trapCard != null
+            && serverStartTrapPrompts.Remove(trapCard.GetComponent<NetworkIdentity>().netId)
+            && serverStartTrapPrompts.Count == 0)
+        {
+            foreach (PlayerManager p in FindObjectsOfType<PlayerManager>())
+                if (!p.IsCpu) p.TargetShowWaitingForTrap(p.connectionToClient, false);
+        }
         // Each prompt is answered once: a double-click (or Decline after
         // cancelling Echo of Silence's discard) must not fight the battle twice.
         LabyrinthObject pausedAttacker = attacker != null ? attacker.GetComponent<LabyrinthObject>() : null;
@@ -3481,9 +3552,10 @@ public class PlayerManager : NetworkBehaviour
         if (wantsToActivate)
         {
             ThisAction actionScript = trapScript;
-            if (pausedAttacker != null) pausedAttacker.ServerEndTrapPause();
+            if (pausedAttacker != null) pausedAttacker.ServerHideTrapWaitMessage(); // still paused until the reveal is over
 
             RpcShowCard(trapCard, "Played", 0);
+            ServerAnnounce(trapCard);
             actionScript.faceup = true;
             actionScript.beInGraveyard = true;
 
@@ -3516,12 +3588,10 @@ public class PlayerManager : NetworkBehaviour
                 this.honeySnareActive = true;
             }
 
-            if (attacker != null && defender != null)
-            {
-                attacker.GetComponent<LabyrinthObject>().ServerResolveAttack(defender, true, actionScript.id);
-            }
-
-            RpcShowCard(trapCard, "PlayerDestroyed", 0);
+            if (pausedAttacker != null && defender != null)
+                StartCoroutine(ResolveAfterReveal(pausedAttacker, defender, actionScript.id, trapCard));
+            else
+                RpcShowCard(trapCard, "PlayerDestroyed", 0);
         }
         else
         {
@@ -3555,7 +3625,7 @@ public class PlayerManager : NetworkBehaviour
         if (!NetworkServer.active) return;
         LabyrinthObject pausedAttacker = attacker != null ? attacker.GetComponent<LabyrinthObject>() : null;
         if (pausedAttacker == null || !pausedAttacker.awaitingTrapAnswer || discardedCard == null) return;
-        pausedAttacker.ServerEndTrapPause();
+        pausedAttacker.ServerHideTrapWaitMessage(); // still paused until the reveal is over
 
         if (discardedCard.GetComponent<ThisCard>() != null) discardedCard.GetComponent<ThisCard>().beInGraveyard = true;
         if (discardedCard.GetComponent<ThisMagic>() != null) discardedCard.GetComponent<ThisMagic>().beInGraveyard = true;
@@ -3564,17 +3634,13 @@ public class PlayerManager : NetworkBehaviour
         RpcShowCard(discardedCard, "PlayerDestroyed", 0);
 
         RpcShowCard(trapCard, "Played", 0);
+        ServerAnnounce(trapCard);
         ThisAction actionScript = trapCard.GetComponent<ThisAction>();
         if (actionScript != null)
         {
             actionScript.faceup = true;
             actionScript.beInGraveyard = true;
         }
-        RpcShowCard(trapCard, "PlayerDestroyed", 0);
-
-        if (attacker != null && defender != null)
-        {
-            attacker.GetComponent<LabyrinthObject>().ServerResolveAttack(defender, true, 1);
-        }
+        StartCoroutine(ResolveAfterReveal(pausedAttacker, defender, 1, trapCard));
     }
 }

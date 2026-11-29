@@ -72,6 +72,7 @@ public class CpuPlayer : MonoBehaviour
     {
         acting = true;
         yield return new WaitForSeconds(1.2f); // let the turn banner play
+        yield return WaitUntilCalm(); // e.g. the player deciding on Honey Snare
 
         // 1. Draw.
         if (!pm.ServerHasDealtHand)
@@ -317,7 +318,7 @@ public class CpuPlayer : MonoBehaviour
 
                 Debug.Log("[CPU] Plays " + data.cardName + ".");
                 pm.ServerPlayCard(spell.gameObject, FreeActionSlot());
-                yield return new WaitForSeconds(1.0f);
+                yield return new WaitForSeconds(CardAnnouncement.TotalTime); // shown to the player first
                 for (int i = 0; i < data.drawXcards; i++)
                 {
                     pm.ServerDrawCard();
@@ -407,7 +408,7 @@ public class CpuPlayer : MonoBehaviour
     {
         Debug.Log("[CPU] Plays " + spell.magicName + " on " + (CardOf(target) != null ? CardOf(target).cardName : target.name) + ".");
         pm.ServerPlayCard(spell.gameObject, FreeActionSlot());
-        yield return new WaitForSeconds(1.0f);
+        yield return new WaitForSeconds(CardAnnouncement.TotalTime); // shown to the player first
         if (target != null) pm.ServerExecuteMagicEffect(spell.gameObject, target.gameObject);
         yield return new WaitForSeconds(1.2f);
     }
@@ -415,13 +416,11 @@ public class CpuPlayer : MonoBehaviour
     // ---- traps ----
 
     // Sets its traps face down, keeping one slot free for spells.
-    // (Honey Snare is skipped: nothing in the game triggers it yet.)
     IEnumerator SetTraps()
     {
         foreach (ThisAction trap in InHand<ThisAction>())
         {
             if (GameManager.IsGameOver || FreeActionSlotCount() <= 1) yield break;
-            if (trap.thisId == 3) continue;
             pm.ServerPlayCard(trap.gameObject, FreeActionSlot());
             yield return new WaitForSeconds(0.8f);
         }
@@ -448,6 +447,31 @@ public class CpuPlayer : MonoBehaviour
             && (defender.attackMode ? weakened < atk : weakened <= def)) return Find(1); // Echo of Silence turns the fight
         if (defenderWouldDie && Find(2) != null) return Find(2); // Phantom Binding: the winner can't move any more
         return null;
+    }
+
+    // Honey Snare, asked at the start of the player's turn: freeze the board
+    // when one of the player's monsters is closing in on its base, or could
+    // reach one of its monsters and win the fight.
+    public bool WantsHoneySnare()
+    {
+        GridBehavior gb = FindObjectOfType<GridBehavior>();
+        if (gb == null) return false;
+        List<LabyrinthObject> mine = MyMonsters();
+        foreach (LabyrinthObject e in EnemyMonsters())
+        {
+            if (e.isImmobile || !e.attackMode) continue;
+            if (RowsFromMyBase(e, gb) <= e.moveRange + 1) return true;
+            GridStat es = e.GetComponentInParent<GridStat>();
+            if (es == null) continue;
+            foreach (LabyrinthObject m in mine)
+            {
+                GridStat ms = m.GetComponentInParent<GridStat>();
+                if (ms == null) continue;
+                int distance = Mathf.Abs(ms.x - es.x) + Mathf.Abs(ms.y - es.y);
+                if (distance <= e.moveRange + 1 && Beats(e, m)) return true;
+            }
+        }
+        return false;
     }
 
     // Echo of Silence's cost: its least useful card in hand.
