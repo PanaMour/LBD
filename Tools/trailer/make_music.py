@@ -26,7 +26,7 @@ def hz(m):
 
 def env(n, a, r):
     e = np.ones(n)
-    a = max(1, int(a * SR)); r = max(1, int(r * SR))
+    a = min(n, max(1, int(a * SR))); r = min(n, max(1, int(r * SR)))  # never longer than the note
     e[:a] = np.linspace(0, 1, a)
     e[-r:] *= np.linspace(1, 0, r)
     return e
