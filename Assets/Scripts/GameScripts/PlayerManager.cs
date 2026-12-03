@@ -1734,8 +1734,7 @@ public class PlayerManager : NetworkBehaviour
             {
                 if (!isServer)
                 {
-                    tc.stars += index;
-                    if (tc.stars < 0) tc.stars = 0;
+                    tc.stars = Mathf.Max(1, tc.stars + index); // never below 1 square
                 }
             }
         }
@@ -3070,15 +3069,17 @@ public class PlayerManager : NetworkBehaviour
                         }
                         else if (magicScript.id == 20) // Weighted Shackles
                         {
-                            monsterScript.moveRange -= 2;
-                            if (monsterScript.moveRange < 0) monsterScript.moveRange = 0;
-                            starChange = -2;
+                            // -2 squares, but a monster always keeps at least 1:
+                            // the change applied (and sent to every screen) is
+                            // only what it actually loses.
+                            int slowed = Mathf.Max(1, monsterScript.moveRange - 2);
+                            starChange = slowed - monsterScript.moveRange;
+                            monsterScript.moveRange = slowed;
                         }
 
                         if (thisCardScript != null)
                         {
-                            thisCardScript.stars += starChange;
-                            if (thisCardScript.stars < 0) thisCardScript.stars = 0;
+                            thisCardScript.stars = Mathf.Max(1, thisCardScript.stars + starChange);
                         }
 
                         if (monsterCardObj != null) RpcShowCard(monsterCardObj, "ChangeStars", starChange);

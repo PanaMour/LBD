@@ -362,7 +362,7 @@ public class CpuPlayer : MonoBehaviour
                 return Best(enemies.FindAll(e => e.attackMode && Atk(e) > Def(e) && Atk(e) >= 1200), e => Threat(e, gb));
 
             case WeightedShackles: // slow down their strongest walker
-                return Best(enemies.FindAll(e => !e.isImmobile && Atk(e) >= 1200), e => Threat(e, gb));
+                return Best(enemies.FindAll(e => !e.isImmobile && e.moveRange > 1 && Atk(e) >= 1200), e => Threat(e, gb));
 
             case LabyrinthDice: // throw a monster that's closing in on its base somewhere random
                 return Best(enemies.FindAll(e => RowsFromMyBase(e, gb) <= 4), e => Threat(e, gb));

@@ -268,6 +268,10 @@ public class DragDrop : NetworkBehaviour
         int actualIndex = 0;
         string actualNumberStr = System.Text.RegularExpressions.Regex.Match(openSpellSlot.name, @"\d+").Value;
         if (int.TryParse(actualNumberStr, out int actualResult)) actualIndex = actualResult - 1;
+        // Played like any other card first, so the opponent's screen shows it
+        // in this player's spell zone (not still in their hand), then equipped.
+        // Commands from one client arrive in order.
+        PlayerManager.CmdPlayCard(gameObject, actualIndex);
         PlayerManager.CmdExecuteMagicEffect(gameObject, target.gameObject, actualIndex);
 
         this.enabled = false;
