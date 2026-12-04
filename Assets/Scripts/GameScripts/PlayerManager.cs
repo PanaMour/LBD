@@ -859,6 +859,12 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdRegenerateLabyrinth()
     {
+        ServerRegenerateLabyrinth();
+    }
+
+    public void ServerRegenerateLabyrinth()
+    {
+        if (!NetworkServer.active) return;
         GridBehavior gb = FindGridBehavior();
         if (gb != null) RpcApplyMazeLayout(gb.RegenerateServerLayout());
     }
@@ -1243,6 +1249,14 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdTributeFrostWraith(GameObject frostWraithCard, GameObject targetMonsterObj)
     {
+        ServerTributeFrostWraith(frostWraithCard, targetMonsterObj);
+    }
+
+    // Server-side versions of the monster abilities (the commands above and
+    // below, and the CPU player). Same rule checks either way.
+    public void ServerTributeFrostWraith(GameObject frostWraithCard, GameObject targetMonsterObj)
+    {
+        if (!NetworkServer.active || frostWraithCard == null) return;
         LabyrinthObject targetMonster = targetMonsterObj != null ? targetMonsterObj.GetComponent<LabyrinthObject>() : null;
         if (targetMonster == null) return;
         string why = ServerTurnProblem();
@@ -1288,6 +1302,12 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdGrantWallwalk(GameObject spiritCard, GameObject targetMonsterObj)
     {
+        ServerGrantWallwalk(spiritCard, targetMonsterObj);
+    }
+
+    public void ServerGrantWallwalk(GameObject spiritCard, GameObject targetMonsterObj)
+    {
+        if (!NetworkServer.active) return;
         ThisCard spirit = spiritCard != null ? spiritCard.GetComponent<ThisCard>() : null;
         LabyrinthObject targetMonster = targetMonsterObj != null ? targetMonsterObj.GetComponent<LabyrinthObject>() : null;
         if (spirit == null || targetMonster == null || targetMonster.card == spiritCard) return;
@@ -1332,6 +1352,12 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdSwapMonsterPositions(GameObject shyMagicianCard, GameObject monsterAObj, GameObject monsterBObj)
     {
+        ServerSwapMonsterPositions(shyMagicianCard, monsterAObj, monsterBObj);
+    }
+
+    public void ServerSwapMonsterPositions(GameObject shyMagicianCard, GameObject monsterAObj, GameObject monsterBObj)
+    {
+        if (!NetworkServer.active) return;
         ThisCard shyCard = shyMagicianCard != null ? shyMagicianCard.GetComponent<ThisCard>() : null;
         if (shyCard == null || shyCard.abilityUsed) return;
 
@@ -1384,6 +1410,9 @@ public class PlayerManager : NetworkBehaviour
         }
         if (!anyEligible) return; // nothing to choose from -- no prompt
 
+        CpuPlayer cpu = GetComponent<CpuPlayer>();
+        if (cpu != null) { cpu.ReviveWithSpookyMan(deathTileName, spookyStars); return; } // no screen to ask on
+
         TargetChooseSpookyManRevival(connectionToClient, deathTileName, spookyStars);
     }
 
@@ -1401,6 +1430,13 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdResolveSpookyManRevival(GameObject reviveCard, string tileName, int freeIndex)
     {
+        ServerResolveSpookyManRevival(reviveCard, tileName, freeIndex);
+    }
+
+    public void ServerResolveSpookyManRevival(GameObject reviveCard, string tileName, int freeIndex)
+    {
+        if (!NetworkServer.active) return;
+        if (reviveCard == null || !OwnedByCaller(reviveCard)) return;
         ThisCard cardScript = reviveCard != null ? reviveCard.GetComponent<ThisCard>() : null;
         if (cardScript == null || !cardScript.beInGraveyard) return; // already resolved or invalid
 
@@ -1487,6 +1523,55 @@ public class PlayerManager : NetworkBehaviour
         if (spell != null) ServerAnnounce(card);
     }
 
+    // An equip card has gone to the Graveyard: undo exactly what it did to the
+    // monster it was equipped to (if that monster is still on the field), on
+    // the server and, through the same messages used to apply it, on both
+    // screens. Runs on the host (see the "Destroyed" handlers in RpcShowCard).
+    public void ServerUnequip(GameObject magicCard)
+    {
+        ThisMagic magic = magicCard != null ? magicCard.GetComponent<ThisMagic>() : null;
+        if (!NetworkServer.active || magic == null || magic.equippedTo == null) return;
+
+        GameObject monsterCard = magic.equippedTo;
+        magic.equippedTo = null;
+        ThisCard tc = monsterCard.GetComponent<ThisCard>();
+        if (tc == null) return;
+        if (tc.equippedTo == magicCard) tc.equippedTo = null;
+        if (tc.beInGraveyard) return; // the monster itself is gone: nothing to undo
+
+        LabyrinthObject monster = null;
+        foreach (LabyrinthObject m in FindObjectsOfType<LabyrinthObject>())
+            if (m.card == monsterCard) { monster = m; break; }
+
+        if (magic.equipBoost != 0) // Divine Sword, Blastigator, typed armour
+        {
+            tc.boost -= magic.equipBoost;
+            RpcShowCard(monsterCard, "EquipBoost", -magic.equipBoost);
+            if (ThisMagic.TryGetRequiredEquipType(magic.id, out Type _))
+            {
+                tc.defBoost -= magic.equipBoost;
+                RpcShowCard(monsterCard, "EquipDefBoost", -magic.equipBoost);
+            }
+        }
+        if (magic.appliedStarChange != 0) // Fleetfoot Blessing, Weighted Shackles
+        {
+            int undo = -magic.appliedStarChange;
+            if (monster != null) monster.moveRange = Mathf.Max(1, monster.moveRange + undo);
+            tc.stars = Mathf.Max(1, tc.stars + undo);
+            RpcShowCard(monsterCard, "ChangeStars", undo);
+            magic.appliedStarChange = 0;
+        }
+        if (magic.removedImmobile) // Mechanical Legs had freed an Immobile monster
+        {
+            if (monster != null) monster.isImmobile = true;
+            tc.isImmobile = true;
+            RpcShowCard(monsterCard, "SetImmobile", 0);
+            magic.removedImmobile = false;
+        }
+        tc.RecalculateStats();
+        Debug.Log("[SERVER] " + magic.magicName + " left the field: its effect on " + tc.cardName + " was undone.");
+    }
+
     public static Magic MagicData(int id)
     {
         foreach (Magic m in MagicDataBase.magicList) if (m.id == id) return m;
@@ -1506,6 +1591,12 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdOpponentDestroyCard(GameObject card, int index)
     {
+        ServerOpponentDestroyCard(card, index);
+    }
+
+    public void ServerOpponentDestroyCard(GameObject card, int index)
+    {
+        if (!NetworkServer.active) return;
         // Aetherwing Butterfly: destroys one of the OPPONENT's cards on the field.
         if (card == null || OwnedByCaller(card) || !IsInActionZone(card.transform)) return;
         if (ServerReject("Destroy", ServerTurnProblem())) return;
@@ -1680,6 +1771,11 @@ public class PlayerManager : NetworkBehaviour
                 MonstersPlayed--;
             }
             if (card.GetComponent<ThisAction>() != null) card.GetComponent<ThisAction>().beInGraveyard = true;
+            if (card.GetComponent<ThisMagic>() != null)
+            {
+                card.GetComponent<ThisMagic>().beInGraveyard = true;
+                if (isServer) ServerUnequip(card); // an equip leaving the field takes its effect with it
+            }
 
             GameObject targetYard = hasAuthority ? EnemyYard : PlayerYard;
 
@@ -1690,6 +1786,11 @@ public class PlayerManager : NetworkBehaviour
             if (card.GetComponent<ThisCard>() != null)
                 card.GetComponent<ThisCard>().beInGraveyard = true;
             if (card.GetComponent<ThisAction>() != null) card.GetComponent<ThisAction>().beInGraveyard = true;
+            if (card.GetComponent<ThisMagic>() != null)
+            {
+                card.GetComponent<ThisMagic>().beInGraveyard = true;
+                if (isServer) ServerUnequip(card); // an equip leaving the field takes its effect with it
+            }
 
             GameObject targetYard = hasAuthority ? PlayerYard : EnemyYard;
 
@@ -3050,6 +3151,7 @@ public class PlayerManager : NetworkBehaviour
 
                     if (magicScript.id == 18) // Mechanical Legs
                     {
+                        magicScript.removedImmobile = monsterScript.isImmobile;
                         monsterScript.isImmobile = false;
                         if (thisCardScript != null) thisCardScript.isImmobile = false;
 
@@ -3081,6 +3183,7 @@ public class PlayerManager : NetworkBehaviour
                         {
                             thisCardScript.stars = Mathf.Max(1, thisCardScript.stars + starChange);
                         }
+                        magicScript.appliedStarChange = starChange; // undone exactly on unequip
 
                         if (monsterCardObj != null) RpcShowCard(monsterCardObj, "ChangeStars", starChange);
 
@@ -3211,6 +3314,14 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdTeleportMonster(GameObject magicCard, GameObject monster, string targetTileName)
     {
+        ServerTeleportMonster(magicCard, monster, targetTileName);
+    }
+
+    // Server-side Teleport, Fatal Square and Labyrinth Morph (the commands, and
+    // the CPU player). Same rule checks either way.
+    public void ServerTeleportMonster(GameObject magicCard, GameObject monster, string targetTileName)
+    {
+        if (!NetworkServer.active) return;
         LabyrinthObject monsterScript = monster != null ? monster.GetComponent<LabyrinthObject>() : null;
         if (magicCard == null || !OwnedByCaller(magicCard)) return;
         bool teleportOk = !ServerReject("Teleport", TeleportProblem(magicCard, monsterScript, targetTileName));
@@ -3335,6 +3446,12 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdApplyTempAtk(GameObject card, int amount)
     {
+        ServerApplyTempAtk(card, amount);
+    }
+
+    public void ServerApplyTempAtk(GameObject card, int amount)
+    {
+        if (!NetworkServer.active) return;
         if (ServerReject("ATK boost", ServerTurnProblem())) return;
         RpcApplyTempAtk(card, amount);
     }
@@ -3398,6 +3515,12 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdForceMoveMonster(GameObject monsterToMove, string targetTileName)
     {
+        ServerForceMoveMonster(monsterToMove, targetTileName);
+    }
+
+    public void ServerForceMoveMonster(GameObject monsterToMove, string targetTileName)
+    {
+        if (!NetworkServer.active) return;
         LabyrinthObject monsterScript = monsterToMove != null ? monsterToMove.GetComponent<LabyrinthObject>() : null;
         if (ServerReject("Rattlesnake move", ServerTurnProblem())) return;
         GridBehavior forceGrid = FindGridBehavior();
@@ -3442,6 +3565,12 @@ public class PlayerManager : NetworkBehaviour
     [Command]
     public void CmdSetFatalSquare(string tileName)
     {
+        ServerSetFatalSquare(tileName);
+    }
+
+    public void ServerSetFatalSquare(string tileName)
+    {
+        if (!NetworkServer.active) return;
         if (ServerReject("Fatal Square", ServerTurnProblem())) return;
         GameObject tileObj = GameObject.Find(tileName);
         if (tileObj != null && tileObj.GetComponentInChildren<LabyrinthObject>() != null) { Debug.Log("[SERVER] Fatal Square rejected: the square isn't empty."); return; }

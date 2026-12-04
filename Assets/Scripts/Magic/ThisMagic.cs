@@ -56,6 +56,10 @@ public class ThisMagic : NetworkBehaviour
     public bool equip;
     public int equipBoost;
     public GameObject equippedTo;
+    // Server-side record of what this equip actually did, so it can be undone
+    // exactly when the card leaves the field (PlayerManager.ServerUnequip).
+    [System.NonSerialized] public int appliedStarChange;  // Fleetfoot Blessing / Weighted Shackles
+    [System.NonSerialized] public bool removedImmobile;   // Mechanical Legs freed an Immobile monster
     bool lostEquipHost;
 
     private bool initialized = false;

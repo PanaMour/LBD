@@ -506,7 +506,7 @@ public class GridBehavior : MonoBehaviour
         return c != null && c.cardProperty == property;
     }
 
-    static bool MonsterHasWallwalk(GameObject monster)
+    public static bool MonsterHasWallwalk(GameObject monster)
     {
         if (monster == null) return false;
         LabyrinthObject lo = monster.GetComponent<LabyrinthObject>();
@@ -864,14 +864,16 @@ public class GridBehavior : MonoBehaviour
     // Squares this monster could walk to this turn, with how many steps each
     // takes: through open passages (any wall with Wallwalk), never through an
     // occupied square, never into the opponent's Card Base.
-    public Dictionary<GridStat, int> ReachableSquares(LabyrinthObject monster)
+    // rangeOverride: walk this many squares instead of the monster's own range
+    // (Rattlesnake moves any monster up to 3).
+    public Dictionary<GridStat, int> ReachableSquares(LabyrinthObject monster, int rangeOverride = -1)
     {
         var result = new Dictionary<GridStat, int>();
         GridStat start = monster != null ? monster.GetComponentInParent<GridStat>() : null;
         if (start == null || gridArray == null) return result;
 
         bool wallwalk = MonsterHasWallwalk(monster.gameObject);
-        int range = monster.moveRange;
+        int range = rangeOverride >= 0 ? rangeOverride : monster.moveRange;
         var steps = new int[columns, rows];
         for (int x = 0; x < columns; x++)
             for (int y = 0; y < rows; y++)
