@@ -27,7 +27,10 @@ public class CpuAvatar : MonoBehaviour
     public static void Create()
     {
         if (FindObjectOfType<CpuAvatar>() != null) return;
-        GameObject prefab = Resources.Load<GameObject>("robo-guardian");
+        // The full-detail model (the board's monsters use a lighter copy);
+        // the normal one if the HD prefab is missing.
+        GameObject prefab = Resources.Load<GameObject>("robo-guardian-hd");
+        if (prefab == null) prefab = Resources.Load<GameObject>("robo-guardian");
         GameObject table = GameObject.Find("TableWood");
         if (prefab == null || table == null || table.GetComponent<Renderer>() == null) return;
         new GameObject("CPU Avatar").AddComponent<CpuAvatar>().Build(prefab, table.GetComponent<Renderer>().bounds);

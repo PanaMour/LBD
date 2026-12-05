@@ -272,6 +272,10 @@ public class PlayerManager : NetworkBehaviour
     public LabyrinthObject teleportMonsterCandidate;
     public bool sprintBoostActive = false;
     public GameObject sprintBoostTarget = null;
+    // Server's own record of this player's Sprint Boost monster this turn:
+    // until the turn ends, it is the only one of their monsters that may move
+    // or attack (LabyrinthObject.ServerSprintBlocks).
+    [System.NonSerialized] public GameObject serverSprintMonster;
     public GameObject activeMagicCard;
     public MagicTargetType currentTargetCriteria;
     public int pendingSlotIndex;
@@ -1975,6 +1979,7 @@ public class PlayerManager : NetworkBehaviour
                 LabyrinthObject lo = player.sprintBoostTarget.GetComponent<LabyrinthObject>();
                 if (lo != null) lo.moveRange -= 4;
             }
+            player.serverSprintMonster = null; // Sprint Boost's lock ends with the turn
         }
 
         GridStat[] allTiles = FindObjectsOfType<GridStat>();
@@ -3136,6 +3141,7 @@ public class PlayerManager : NetworkBehaviour
                 else if (magicScript.id == 17) // Sprint Boost
                 {
                     monsterScript.moveRange += 4;
+                    serverSprintMonster = targetMonster;
                     RpcActivateSprintBoost(targetMonster);
                 }
                 break;

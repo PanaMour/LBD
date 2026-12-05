@@ -437,6 +437,7 @@ public class LabyrinthObject : NetworkBehaviour
             if (p.honeySnareActive) { Debug.Log("[SERVER] Move rejected: Honey Snare is active."); return; }
         bool ownerIsHost = connectionToClient == null || connectionToClient == NetworkServer.localConnection;
         if (ownerIsHost != PlayerManager.ServerHostHasTurn) { Debug.Log("[SERVER] Move rejected: not this player's turn."); return; }
+        if (ServerSprintBlocks()) { Debug.Log("[SERVER] Move rejected: Sprint Boost lets only the boosted monster move this turn."); return; }
 
         GridBehavior gb = FindGrid();
         Transform tile = gb != null ? gb.transform.Find(tileName) : null;
@@ -882,7 +883,17 @@ public class LabyrinthObject : NetworkBehaviour
 
         bool ownerIsHost = connectionToClient == null || connectionToClient == NetworkServer.localConnection;
         if (ownerIsHost != PlayerManager.ServerHostHasTurn) { Debug.Log("[SERVER] Attack rejected: not this player's turn."); return false; }
+        if (ServerSprintBlocks()) { Debug.Log("[SERVER] Attack rejected: Sprint Boost lets only the boosted monster attack this turn."); return false; }
         return true;
+    }
+
+    // Sprint Boost: "Other monsters can't attack nor move this turn." True when
+    // this monster's owner boosted a different monster this turn.
+    bool ServerSprintBlocks()
+    {
+        PlayerManager owner = connectionToClient != null && connectionToClient.identity != null
+            ? connectionToClient.identity.GetComponent<PlayerManager>() : null;
+        return owner != null && owner.serverSprintMonster != null && owner.serverSprintMonster != gameObject;
     }
 
     void ResetGridColors()
