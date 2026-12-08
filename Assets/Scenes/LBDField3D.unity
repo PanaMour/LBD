@@ -179,6 +179,8 @@ MonoBehaviour:
   gridtile: {fileID: 2343879}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2343882
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -444,6 +446,8 @@ MonoBehaviour:
   gridtile: {fileID: 4115421}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &4115424
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -603,6 +607,8 @@ MonoBehaviour:
   gridtile: {fileID: 7623416}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &7623419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1158,6 +1164,8 @@ MonoBehaviour:
   gridtile: {fileID: 21828490}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &21828493
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1424,6 +1432,8 @@ MonoBehaviour:
   gridtile: {fileID: 26298782}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &26298785
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1891,6 +1901,8 @@ MonoBehaviour:
   gridtile: {fileID: 40293725}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &40293728
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2050,6 +2062,8 @@ MonoBehaviour:
   gridtile: {fileID: 42187798}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &42187801
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2209,6 +2223,8 @@ MonoBehaviour:
   gridtile: {fileID: 46169388}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &46169391
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2365,6 +2381,8 @@ MonoBehaviour:
   gridtile: {fileID: 49214253}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &49214256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2634,6 +2652,8 @@ MonoBehaviour:
   gridtile: {fileID: 52559837}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &52559840
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2790,6 +2810,8 @@ MonoBehaviour:
   gridtile: {fileID: 56784792}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &56784795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2950,6 +2972,8 @@ MonoBehaviour:
   gridtile: {fileID: 58905749}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &58905752
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3216,6 +3240,8 @@ MonoBehaviour:
   gridtile: {fileID: 68200126}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &68200129
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3376,6 +3402,8 @@ MonoBehaviour:
   gridtile: {fileID: 79097654}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &79097657
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3604,6 +3632,8 @@ MonoBehaviour:
   gridtile: {fileID: 83860713}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &83860716
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3763,6 +3793,8 @@ MonoBehaviour:
   gridtile: {fileID: 86677927}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &86677930
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3922,6 +3954,8 @@ MonoBehaviour:
   gridtile: {fileID: 91769666}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &91769669
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4078,6 +4112,8 @@ MonoBehaviour:
   gridtile: {fileID: 93837197}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &93837200
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4238,6 +4274,8 @@ MonoBehaviour:
   gridtile: {fileID: 97633273}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &97633276
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4507,6 +4545,8 @@ MonoBehaviour:
   gridtile: {fileID: 99396061}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &99396064
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4875,6 +4915,8 @@ MonoBehaviour:
   gridtile: {fileID: 104005230}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &104005233
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5038,6 +5080,8 @@ MonoBehaviour:
   gridtile: {fileID: 107299181}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &107299184
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5197,6 +5241,8 @@ MonoBehaviour:
   gridtile: {fileID: 108554530}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &108554533
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5356,6 +5402,8 @@ MonoBehaviour:
   gridtile: {fileID: 111808650}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &111808653
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5515,6 +5563,8 @@ MonoBehaviour:
   gridtile: {fileID: 112426965}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &112426968
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5780,6 +5830,8 @@ MonoBehaviour:
   gridtile: {fileID: 116777198}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &116777201
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5939,6 +5991,8 @@ MonoBehaviour:
   gridtile: {fileID: 121039996}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &121039999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6098,6 +6152,8 @@ MonoBehaviour:
   gridtile: {fileID: 122756339}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &122756342
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6363,6 +6419,8 @@ MonoBehaviour:
   gridtile: {fileID: 128535151}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &128535154
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6519,6 +6577,8 @@ MonoBehaviour:
   gridtile: {fileID: 133910737}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &133910740
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6679,6 +6739,8 @@ MonoBehaviour:
   gridtile: {fileID: 134965382}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &134965385
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6945,6 +7007,8 @@ MonoBehaviour:
   gridtile: {fileID: 141259445}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &141259448
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7108,6 +7172,8 @@ MonoBehaviour:
   gridtile: {fileID: 145881875}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &145881878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7373,6 +7439,8 @@ MonoBehaviour:
   gridtile: {fileID: 149011812}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &149011815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7639,6 +7707,8 @@ MonoBehaviour:
   gridtile: {fileID: 157499501}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &157499504
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8013,6 +8083,8 @@ MonoBehaviour:
   gridtile: {fileID: 174051095}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &174051098
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8385,6 +8457,8 @@ MonoBehaviour:
   gridtile: {fileID: 179795990}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &179795993
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8545,6 +8619,8 @@ MonoBehaviour:
   gridtile: {fileID: 180225524}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &180225527
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8891,6 +8967,8 @@ MonoBehaviour:
   gridtile: {fileID: 184212946}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &184212949
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9047,6 +9125,8 @@ MonoBehaviour:
   gridtile: {fileID: 188394289}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &188394292
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9210,6 +9290,8 @@ MonoBehaviour:
   gridtile: {fileID: 193477672}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &193477675
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9369,6 +9451,8 @@ MonoBehaviour:
   gridtile: {fileID: 196341948}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &196341951
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9634,6 +9718,8 @@ MonoBehaviour:
   gridtile: {fileID: 208056055}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &208056058
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10005,6 +10091,8 @@ MonoBehaviour:
   gridtile: {fileID: 224625177}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &224625180
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10161,6 +10249,8 @@ MonoBehaviour:
   gridtile: {fileID: 225108895}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &225108898
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10321,6 +10411,8 @@ MonoBehaviour:
   gridtile: {fileID: 229221547}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &229221550
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10484,6 +10576,8 @@ MonoBehaviour:
   gridtile: {fileID: 229977146}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &229977149
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10640,6 +10734,8 @@ MonoBehaviour:
   gridtile: {fileID: 231296110}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &231296113
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10803,6 +10899,8 @@ MonoBehaviour:
   gridtile: {fileID: 235445742}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &235445745
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11068,6 +11166,8 @@ MonoBehaviour:
   gridtile: {fileID: 242165270}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &242165273
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11227,6 +11327,8 @@ MonoBehaviour:
   gridtile: {fileID: 242212624}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &242212627
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11386,6 +11488,8 @@ MonoBehaviour:
   gridtile: {fileID: 242952025}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &242952028
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11545,6 +11649,8 @@ MonoBehaviour:
   gridtile: {fileID: 243010638}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &243010641
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11704,6 +11810,8 @@ MonoBehaviour:
   gridtile: {fileID: 248866722}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &248866725
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11863,6 +11971,8 @@ MonoBehaviour:
   gridtile: {fileID: 249256357}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &249256360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12019,6 +12129,8 @@ MonoBehaviour:
   gridtile: {fileID: 255581190}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &255581193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12182,6 +12294,8 @@ MonoBehaviour:
   gridtile: {fileID: 258643584}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &258643587
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12338,6 +12452,8 @@ MonoBehaviour:
   gridtile: {fileID: 268695326}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &268695329
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12501,6 +12617,8 @@ MonoBehaviour:
   gridtile: {fileID: 276005323}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &276005326
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12660,6 +12778,8 @@ MonoBehaviour:
   gridtile: {fileID: 281374163}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &281374166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12819,6 +12939,8 @@ MonoBehaviour:
   gridtile: {fileID: 283698253}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &283698256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12978,6 +13100,8 @@ MonoBehaviour:
   gridtile: {fileID: 284033659}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &284033662
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13243,6 +13367,8 @@ MonoBehaviour:
   gridtile: {fileID: 289412901}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &289412904
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13402,6 +13528,8 @@ MonoBehaviour:
   gridtile: {fileID: 292773411}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &292773414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13561,6 +13689,8 @@ MonoBehaviour:
   gridtile: {fileID: 296611077}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &296611080
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13720,6 +13850,8 @@ MonoBehaviour:
   gridtile: {fileID: 297749149}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &297749152
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13879,6 +14011,8 @@ MonoBehaviour:
   gridtile: {fileID: 298652641}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &298652644
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14250,6 +14384,8 @@ MonoBehaviour:
   gridtile: {fileID: 299564952}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &299564955
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14409,6 +14545,8 @@ MonoBehaviour:
   gridtile: {fileID: 301144210}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &301144213
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14568,6 +14706,8 @@ MonoBehaviour:
   gridtile: {fileID: 304522720}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &304522723
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14727,6 +14867,8 @@ MonoBehaviour:
   gridtile: {fileID: 307223638}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &307223641
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14886,6 +15028,8 @@ MonoBehaviour:
   gridtile: {fileID: 319054270}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &319054273
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15045,6 +15189,8 @@ MonoBehaviour:
   gridtile: {fileID: 319639524}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &319639527
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15310,6 +15456,8 @@ MonoBehaviour:
   gridtile: {fileID: 323733619}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &323733622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15572,6 +15720,8 @@ MonoBehaviour:
   gridtile: {fileID: 334830996}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &334830999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15735,6 +15885,8 @@ MonoBehaviour:
   gridtile: {fileID: 338203309}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &338203312
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15891,6 +16043,8 @@ MonoBehaviour:
   gridtile: {fileID: 340220443}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &340220446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16051,6 +16205,8 @@ MonoBehaviour:
   gridtile: {fileID: 341647182}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &341647185
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16211,6 +16367,8 @@ MonoBehaviour:
   gridtile: {fileID: 349578304}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &349578307
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16480,6 +16638,8 @@ MonoBehaviour:
   gridtile: {fileID: 351357955}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &351357958
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16779,6 +16939,8 @@ MonoBehaviour:
   gridtile: {fileID: 353430432}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &353430435
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17048,6 +17210,8 @@ MonoBehaviour:
   gridtile: {fileID: 357520435}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &357520438
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17207,6 +17371,8 @@ MonoBehaviour:
   gridtile: {fileID: 358040713}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &358040716
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17363,6 +17529,8 @@ MonoBehaviour:
   gridtile: {fileID: 359257938}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &359257941
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17638,6 +17806,8 @@ MonoBehaviour:
   gridtile: {fileID: 362646896}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &362646899
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17794,6 +17964,8 @@ MonoBehaviour:
   gridtile: {fileID: 363226568}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &363226571
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18166,6 +18338,8 @@ MonoBehaviour:
   gridtile: {fileID: 372670513}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &372670516
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18329,6 +18503,8 @@ MonoBehaviour:
   gridtile: {fileID: 376221739}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &376221742
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18591,6 +18767,8 @@ MonoBehaviour:
   gridtile: {fileID: 390449563}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &390449566
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18751,6 +18929,8 @@ MonoBehaviour:
   gridtile: {fileID: 390758797}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &390758800
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18911,6 +19091,8 @@ MonoBehaviour:
   gridtile: {fileID: 391338063}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &391338066
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19071,6 +19253,8 @@ MonoBehaviour:
   gridtile: {fileID: 393257528}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &393257531
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19234,6 +19418,8 @@ MonoBehaviour:
   gridtile: {fileID: 395649128}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &395649131
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19393,6 +19579,8 @@ MonoBehaviour:
   gridtile: {fileID: 402565649}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &402565652
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19655,6 +19843,8 @@ MonoBehaviour:
   gridtile: {fileID: 406762337}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &406762340
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19815,6 +20005,8 @@ MonoBehaviour:
   gridtile: {fileID: 409303255}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &409303258
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20190,6 +20382,8 @@ MonoBehaviour:
   gridtile: {fileID: 412827198}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &412827201
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20346,6 +20540,8 @@ MonoBehaviour:
   gridtile: {fileID: 419324421}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &419324424
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20509,6 +20705,8 @@ MonoBehaviour:
   gridtile: {fileID: 421497806}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &421497809
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20771,6 +20969,8 @@ MonoBehaviour:
   gridtile: {fileID: 432697430}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &432697433
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20946,6 +21146,8 @@ MonoBehaviour:
   gridtile: {fileID: 434519509}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &434519512
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21105,6 +21307,8 @@ MonoBehaviour:
   gridtile: {fileID: 434867594}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &434867597
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21264,6 +21468,8 @@ MonoBehaviour:
   gridtile: {fileID: 437319111}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &437319114
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21761,6 +21967,8 @@ MonoBehaviour:
   gridtile: {fileID: 441018532}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &441018535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21924,6 +22132,8 @@ MonoBehaviour:
   gridtile: {fileID: 444527855}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &444527858
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22083,6 +22293,8 @@ MonoBehaviour:
   gridtile: {fileID: 445383456}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &445383459
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22399,6 +22611,8 @@ MonoBehaviour:
   gridtile: {fileID: 445615669}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &445615672
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22664,6 +22878,8 @@ MonoBehaviour:
   gridtile: {fileID: 448455209}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &448455212
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22823,6 +23039,8 @@ MonoBehaviour:
   gridtile: {fileID: 453917290}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &453917293
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22982,6 +23200,8 @@ MonoBehaviour:
   gridtile: {fileID: 455355083}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &455355086
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23141,6 +23361,8 @@ MonoBehaviour:
   gridtile: {fileID: 457381979}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &457381982
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23406,6 +23628,8 @@ MonoBehaviour:
   gridtile: {fileID: 459744087}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &459744090
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23671,6 +23895,8 @@ MonoBehaviour:
   gridtile: {fileID: 464287238}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &464287241
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23830,6 +24056,8 @@ MonoBehaviour:
   gridtile: {fileID: 464928605}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &464928608
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24092,6 +24320,8 @@ MonoBehaviour:
   gridtile: {fileID: 469226684}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &469226687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24255,6 +24485,8 @@ MonoBehaviour:
   gridtile: {fileID: 469327633}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &469327636
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24411,6 +24643,8 @@ MonoBehaviour:
   gridtile: {fileID: 471307997}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &471308000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24574,6 +24808,8 @@ MonoBehaviour:
   gridtile: {fileID: 471390545}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &471390548
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24733,6 +24969,8 @@ MonoBehaviour:
   gridtile: {fileID: 472176421}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &472176424
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24892,6 +25130,8 @@ MonoBehaviour:
   gridtile: {fileID: 472342676}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &472342679
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25051,6 +25291,8 @@ MonoBehaviour:
   gridtile: {fileID: 473956246}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &473956249
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25207,6 +25449,8 @@ MonoBehaviour:
   gridtile: {fileID: 476586630}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &476586633
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25582,6 +25826,8 @@ MonoBehaviour:
   gridtile: {fileID: 485796141}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &485796144
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25738,6 +25984,8 @@ MonoBehaviour:
   gridtile: {fileID: 488238704}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &488238707
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25901,6 +26149,8 @@ MonoBehaviour:
   gridtile: {fileID: 488504229}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &488504232
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26060,6 +26310,8 @@ MonoBehaviour:
   gridtile: {fileID: 506519316}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &506519319
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26322,6 +26574,8 @@ MonoBehaviour:
   gridtile: {fileID: 509472542}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &509472545
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26485,6 +26739,8 @@ MonoBehaviour:
   gridtile: {fileID: 515131476}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &515131479
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26644,6 +26900,8 @@ MonoBehaviour:
   gridtile: {fileID: 515452467}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &515452470
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27044,6 +27302,8 @@ MonoBehaviour:
   gridtile: {fileID: 524695776}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &524695779
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27203,6 +27463,8 @@ MonoBehaviour:
   gridtile: {fileID: 530939778}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &530939781
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27359,6 +27621,8 @@ MonoBehaviour:
   gridtile: {fileID: 533442175}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &533442178
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27522,6 +27786,8 @@ MonoBehaviour:
   gridtile: {fileID: 535225388}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &535225391
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27687,6 +27953,8 @@ MonoBehaviour:
   gridtile: {fileID: 543182289}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &543182292
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27846,6 +28114,8 @@ MonoBehaviour:
   gridtile: {fileID: 543916931}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &543916934
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28005,6 +28275,8 @@ MonoBehaviour:
   gridtile: {fileID: 546987378}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &546987381
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28240,6 +28512,8 @@ MonoBehaviour:
   gridtile: {fileID: 555957896}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &555957899
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28403,6 +28677,8 @@ MonoBehaviour:
   gridtile: {fileID: 557967928}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &557967931
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28559,6 +28835,8 @@ MonoBehaviour:
   gridtile: {fileID: 566378397}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &566378400
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28722,6 +29000,8 @@ MonoBehaviour:
   gridtile: {fileID: 573656248}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &573656251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28878,6 +29158,8 @@ MonoBehaviour:
   gridtile: {fileID: 574549239}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &574549242
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29041,6 +29323,8 @@ MonoBehaviour:
   gridtile: {fileID: 580294250}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &580294253
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29200,6 +29484,8 @@ MonoBehaviour:
   gridtile: {fileID: 580303725}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &580303728
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29571,6 +29857,8 @@ MonoBehaviour:
   gridtile: {fileID: 586136824}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &586136827
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29730,6 +30018,8 @@ MonoBehaviour:
   gridtile: {fileID: 586817392}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &586817395
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29995,6 +30285,8 @@ MonoBehaviour:
   gridtile: {fileID: 588971382}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &588971385
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30260,6 +30552,8 @@ MonoBehaviour:
   gridtile: {fileID: 599494655}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &599494658
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30525,6 +30819,8 @@ MonoBehaviour:
   gridtile: {fileID: 622173674}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &622173677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30684,6 +30980,8 @@ MonoBehaviour:
   gridtile: {fileID: 622553617}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &622553620
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30843,6 +31141,8 @@ MonoBehaviour:
   gridtile: {fileID: 623803224}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &623803227
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30999,6 +31299,8 @@ MonoBehaviour:
   gridtile: {fileID: 625605311}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &625605314
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31159,6 +31461,8 @@ MonoBehaviour:
   gridtile: {fileID: 627953638}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &627953641
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31322,6 +31626,8 @@ MonoBehaviour:
   gridtile: {fileID: 637942068}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &637942071
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31478,7 +31784,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
@@ -31717,6 +32023,8 @@ MonoBehaviour:
   gridtile: {fileID: 653193803}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &653193806
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31873,6 +32181,8 @@ MonoBehaviour:
   gridtile: {fileID: 659815798}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &659815801
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32142,6 +32452,8 @@ MonoBehaviour:
   gridtile: {fileID: 660677770}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &660677773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32301,6 +32613,8 @@ MonoBehaviour:
   gridtile: {fileID: 668010781}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &668010784
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32566,6 +32880,8 @@ MonoBehaviour:
   gridtile: {fileID: 669828148}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &669828151
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32725,6 +33041,8 @@ MonoBehaviour:
   gridtile: {fileID: 670092004}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &670092007
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32884,6 +33202,8 @@ MonoBehaviour:
   gridtile: {fileID: 670171214}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &670171217
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33040,6 +33360,8 @@ MonoBehaviour:
   gridtile: {fileID: 672001034}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &672001037
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33306,6 +33628,8 @@ MonoBehaviour:
   gridtile: {fileID: 674930674}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &674930677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33572,6 +33896,8 @@ MonoBehaviour:
   gridtile: {fileID: 684821268}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &684821271
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33735,6 +34061,8 @@ MonoBehaviour:
   gridtile: {fileID: 691371283}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &691371286
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34106,6 +34434,8 @@ MonoBehaviour:
   gridtile: {fileID: 699761880}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &699761883
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34265,6 +34595,8 @@ MonoBehaviour:
   gridtile: {fileID: 701801278}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &701801281
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34713,6 +35045,8 @@ MonoBehaviour:
   gridtile: {fileID: 708394018}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &708394021
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34975,6 +35309,8 @@ MonoBehaviour:
   gridtile: {fileID: 721926306}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &721926309
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35138,6 +35474,8 @@ MonoBehaviour:
   gridtile: {fileID: 724255535}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &724255538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35612,6 +35950,8 @@ MonoBehaviour:
   gridtile: {fileID: 738053433}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &738053436
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35881,6 +36221,8 @@ MonoBehaviour:
   gridtile: {fileID: 739006139}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &739006142
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36196,6 +36538,8 @@ MonoBehaviour:
   gridtile: {fileID: 741098076}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &741098079
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36352,6 +36696,8 @@ MonoBehaviour:
   gridtile: {fileID: 741404290}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &741404293
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36515,6 +36861,8 @@ MonoBehaviour:
   gridtile: {fileID: 742615571}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &742615574
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36763,6 +37111,8 @@ MonoBehaviour:
   gridtile: {fileID: 747636877}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &747636880
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37029,6 +37379,8 @@ MonoBehaviour:
   gridtile: {fileID: 761741719}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &761741722
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37295,6 +37647,8 @@ MonoBehaviour:
   gridtile: {fileID: 770207357}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &770207360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37458,6 +37812,8 @@ MonoBehaviour:
   gridtile: {fileID: 775430253}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &775430256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37617,6 +37973,8 @@ MonoBehaviour:
   gridtile: {fileID: 776283515}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &776283518
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37776,6 +38134,8 @@ MonoBehaviour:
   gridtile: {fileID: 776378650}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &776378653
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38038,6 +38398,8 @@ MonoBehaviour:
   gridtile: {fileID: 784887598}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &784887601
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38247,6 +38609,8 @@ MonoBehaviour:
   gridtile: {fileID: 789112937}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &789112940
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38509,6 +38873,8 @@ MonoBehaviour:
   gridtile: {fileID: 791392382}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &791392385
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38669,6 +39035,8 @@ MonoBehaviour:
   gridtile: {fileID: 792027223}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &792027226
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38832,6 +39200,8 @@ MonoBehaviour:
   gridtile: {fileID: 792121408}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &792121411
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39203,6 +39573,8 @@ MonoBehaviour:
   gridtile: {fileID: 801407222}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &801407225
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39362,6 +39734,8 @@ MonoBehaviour:
   gridtile: {fileID: 801445435}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &801445438
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39705,6 +40079,8 @@ MonoBehaviour:
   gridtile: {fileID: 810901863}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &810901866
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39864,6 +40240,8 @@ MonoBehaviour:
   gridtile: {fileID: 810928468}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &810928471
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40274,6 +40652,8 @@ MonoBehaviour:
   gridtile: {fileID: 821967432}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &821967435
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40518,6 +40898,8 @@ MonoBehaviour:
   gridtile: {fileID: 825058744}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &825058747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40677,6 +41059,8 @@ MonoBehaviour:
   gridtile: {fileID: 825751421}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &825751424
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40942,6 +41326,8 @@ MonoBehaviour:
   gridtile: {fileID: 829910669}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &829910672
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41098,6 +41484,8 @@ MonoBehaviour:
   gridtile: {fileID: 830130118}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &830130121
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41261,6 +41649,8 @@ MonoBehaviour:
   gridtile: {fileID: 836218073}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &836218076
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41420,6 +41810,8 @@ MonoBehaviour:
   gridtile: {fileID: 843097016}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &843097019
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41579,6 +41971,8 @@ MonoBehaviour:
   gridtile: {fileID: 847369275}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &847369278
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41738,6 +42132,8 @@ MonoBehaviour:
   gridtile: {fileID: 854584256}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &854584259
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41897,6 +42293,8 @@ MonoBehaviour:
   gridtile: {fileID: 858703010}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &858703013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42056,6 +42454,8 @@ MonoBehaviour:
   gridtile: {fileID: 859250621}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &859250624
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42215,6 +42615,8 @@ MonoBehaviour:
   gridtile: {fileID: 859352516}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &859352519
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42371,6 +42773,8 @@ MonoBehaviour:
   gridtile: {fileID: 859799300}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &859799303
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42640,6 +43044,8 @@ MonoBehaviour:
   gridtile: {fileID: 863339884}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &863339887
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42799,6 +43205,8 @@ MonoBehaviour:
   gridtile: {fileID: 867769744}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &867769747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42955,6 +43363,8 @@ MonoBehaviour:
   gridtile: {fileID: 872601910}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &872601913
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43330,6 +43740,8 @@ MonoBehaviour:
   gridtile: {fileID: 876034505}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &876034508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43592,6 +44004,8 @@ MonoBehaviour:
   gridtile: {fileID: 881531416}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &881531419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43861,6 +44275,8 @@ MonoBehaviour:
   gridtile: {fileID: 892630713}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &892630716
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44020,6 +44436,8 @@ MonoBehaviour:
   gridtile: {fileID: 893586056}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &893586059
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44176,6 +44594,8 @@ MonoBehaviour:
   gridtile: {fileID: 896415521}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &896415524
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44407,6 +44827,8 @@ MonoBehaviour:
   gridtile: {fileID: 900191322}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &900191325
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44563,6 +44985,8 @@ MonoBehaviour:
   gridtile: {fileID: 900911024}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &900911027
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44726,6 +45150,8 @@ MonoBehaviour:
   gridtile: {fileID: 903176652}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &903176655
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44885,6 +45311,8 @@ MonoBehaviour:
   gridtile: {fileID: 906688492}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &906688495
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45150,6 +45578,8 @@ MonoBehaviour:
   gridtile: {fileID: 909808537}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &909808540
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45415,6 +45845,8 @@ MonoBehaviour:
   gridtile: {fileID: 916066110}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &916066113
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45680,6 +46112,8 @@ MonoBehaviour:
   gridtile: {fileID: 917395748}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &917395751
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45898,6 +46332,8 @@ MonoBehaviour:
   gridtile: {fileID: 925818938}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &925818941
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46061,6 +46497,8 @@ MonoBehaviour:
   gridtile: {fileID: 929920456}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &929920459
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46220,6 +46658,8 @@ MonoBehaviour:
   gridtile: {fileID: 931846274}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &931846277
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46407,6 +46847,8 @@ MonoBehaviour:
   gridtile: {fileID: 932912269}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &932912272
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46567,6 +47009,8 @@ MonoBehaviour:
   gridtile: {fileID: 942124578}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &942124581
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46730,6 +47174,8 @@ MonoBehaviour:
   gridtile: {fileID: 944379344}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &944379347
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46889,6 +47335,8 @@ MonoBehaviour:
   gridtile: {fileID: 944473620}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &944473623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47048,6 +47496,8 @@ MonoBehaviour:
   gridtile: {fileID: 958063545}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &958063548
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47204,6 +47654,8 @@ MonoBehaviour:
   gridtile: {fileID: 961626585}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &961626588
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47364,6 +47816,8 @@ MonoBehaviour:
   gridtile: {fileID: 961697532}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &961697535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47527,6 +47981,8 @@ MonoBehaviour:
   gridtile: {fileID: 961775054}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &961775057
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47683,6 +48139,8 @@ MonoBehaviour:
   gridtile: {fileID: 964941701}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &964941704
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47846,6 +48304,8 @@ MonoBehaviour:
   gridtile: {fileID: 965697888}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &965697891
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48005,6 +48465,8 @@ MonoBehaviour:
   gridtile: {fileID: 966454416}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &966454419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48164,6 +48626,8 @@ MonoBehaviour:
   gridtile: {fileID: 967372830}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &967372833
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48320,6 +48784,8 @@ MonoBehaviour:
   gridtile: {fileID: 967404594}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &967404597
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48589,6 +49055,8 @@ MonoBehaviour:
   gridtile: {fileID: 972153692}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &972153695
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48745,6 +49213,8 @@ MonoBehaviour:
   gridtile: {fileID: 972885384}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &972885387
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48983,6 +49453,8 @@ MonoBehaviour:
   gridtile: {fileID: 991590335}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &991590338
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49142,6 +49614,8 @@ MonoBehaviour:
   gridtile: {fileID: 993766450}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &993766453
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49404,6 +49878,8 @@ MonoBehaviour:
   gridtile: {fileID: 1002738270}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1002738273
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49603,6 +50079,8 @@ MonoBehaviour:
   gridtile: {fileID: 1023464945}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1023464948
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49766,6 +50244,8 @@ MonoBehaviour:
   gridtile: {fileID: 1028016213}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1028016216
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49931,6 +50411,8 @@ MonoBehaviour:
   gridtile: {fileID: 1033589247}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1033589250
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50087,6 +50569,8 @@ MonoBehaviour:
   gridtile: {fileID: 1037050174}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1037050177
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50250,6 +50734,8 @@ MonoBehaviour:
   gridtile: {fileID: 1039403856}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1039403859
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50409,6 +50895,8 @@ MonoBehaviour:
   gridtile: {fileID: 1042519637}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1042519640
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50565,6 +51053,8 @@ MonoBehaviour:
   gridtile: {fileID: 1057684896}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1057684899
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50728,6 +51218,8 @@ MonoBehaviour:
   gridtile: {fileID: 1060027452}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1060027455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50887,6 +51379,8 @@ MonoBehaviour:
   gridtile: {fileID: 1066823772}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1066823775
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51152,6 +51646,8 @@ MonoBehaviour:
   gridtile: {fileID: 1083758180}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1083758183
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51311,6 +51807,8 @@ MonoBehaviour:
   gridtile: {fileID: 1084831658}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1084831661
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51576,6 +52074,8 @@ MonoBehaviour:
   gridtile: {fileID: 1086219975}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1086219978
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51735,6 +52235,8 @@ MonoBehaviour:
   gridtile: {fileID: 1089046672}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1089046675
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51894,6 +52396,8 @@ MonoBehaviour:
   gridtile: {fileID: 1090172147}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1090172150
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52159,6 +52663,8 @@ MonoBehaviour:
   gridtile: {fileID: 1095514886}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1095514889
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52739,6 +53245,8 @@ MonoBehaviour:
   gridtile: {fileID: 1104616888}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1104616891
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52899,6 +53407,8 @@ MonoBehaviour:
   gridtile: {fileID: 1105314628}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1105314631
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53059,6 +53569,8 @@ MonoBehaviour:
   gridtile: {fileID: 1106163131}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1106163134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53328,6 +53840,8 @@ MonoBehaviour:
   gridtile: {fileID: 1111772084}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1111772087
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53487,6 +54001,8 @@ MonoBehaviour:
   gridtile: {fileID: 1112369877}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1112369880
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53646,6 +54162,8 @@ MonoBehaviour:
   gridtile: {fileID: 1112995804}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1112995807
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53805,6 +54323,8 @@ MonoBehaviour:
   gridtile: {fileID: 1115197280}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1115197283
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53961,6 +54481,8 @@ MonoBehaviour:
   gridtile: {fileID: 1116198292}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1116198295
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54124,6 +54646,8 @@ MonoBehaviour:
   gridtile: {fileID: 1117797072}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1117797075
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54283,6 +54807,8 @@ MonoBehaviour:
   gridtile: {fileID: 1119743553}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1119743556
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54548,6 +55074,8 @@ MonoBehaviour:
   gridtile: {fileID: 1121246408}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1121246411
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54707,6 +55235,8 @@ MonoBehaviour:
   gridtile: {fileID: 1121578285}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1121578288
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54972,6 +55502,8 @@ MonoBehaviour:
   gridtile: {fileID: 1122600231}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1122600234
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55131,6 +55663,8 @@ MonoBehaviour:
   gridtile: {fileID: 1125447348}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1125447351
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55296,6 +55830,8 @@ MonoBehaviour:
   gridtile: {fileID: 1128690471}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1128690474
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55455,6 +55991,8 @@ MonoBehaviour:
   gridtile: {fileID: 1131702770}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1131702773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55611,6 +56149,8 @@ MonoBehaviour:
   gridtile: {fileID: 1132405331}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1132405334
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56063,6 +56603,8 @@ MonoBehaviour:
   gridtile: {fileID: 1157367434}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1157367437
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56222,6 +56764,8 @@ MonoBehaviour:
   gridtile: {fileID: 1158396271}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1158396274
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56378,6 +56922,8 @@ MonoBehaviour:
   gridtile: {fileID: 1158924274}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1158924277
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56541,6 +57087,8 @@ MonoBehaviour:
   gridtile: {fileID: 1159147593}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1159147596
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56912,6 +57460,8 @@ MonoBehaviour:
   gridtile: {fileID: 1165106232}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1165106235
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57071,6 +57621,8 @@ MonoBehaviour:
   gridtile: {fileID: 1167314707}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1167314710
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57227,6 +57779,8 @@ MonoBehaviour:
   gridtile: {fileID: 1172599220}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1172599223
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57387,6 +57941,8 @@ MonoBehaviour:
   gridtile: {fileID: 1173265258}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1173265261
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57656,6 +58212,8 @@ MonoBehaviour:
   gridtile: {fileID: 1176237776}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1176237779
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57815,6 +58373,8 @@ MonoBehaviour:
   gridtile: {fileID: 1179179958}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1179179961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57974,6 +58534,8 @@ MonoBehaviour:
   gridtile: {fileID: 1179848021}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1179848024
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58133,6 +58695,8 @@ MonoBehaviour:
   gridtile: {fileID: 1183620377}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1183620380
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58292,6 +58856,8 @@ MonoBehaviour:
   gridtile: {fileID: 1186385344}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1186385347
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58557,6 +59123,8 @@ MonoBehaviour:
   gridtile: {fileID: 1191495013}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1191495016
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58713,6 +59281,8 @@ MonoBehaviour:
   gridtile: {fileID: 1194946610}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1194946613
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58873,6 +59443,8 @@ MonoBehaviour:
   gridtile: {fileID: 1195636091}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1195636094
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59033,6 +59605,8 @@ MonoBehaviour:
   gridtile: {fileID: 1196858859}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1196858862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59299,6 +59873,8 @@ MonoBehaviour:
   gridtile: {fileID: 1210053691}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1210053694
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59568,6 +60144,8 @@ MonoBehaviour:
   gridtile: {fileID: 1217332052}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1217332055
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59833,6 +60411,8 @@ MonoBehaviour:
   gridtile: {fileID: 1219343439}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1219343442
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60098,6 +60678,8 @@ MonoBehaviour:
   gridtile: {fileID: 1237468453}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1237468456
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60254,6 +60836,8 @@ MonoBehaviour:
   gridtile: {fileID: 1239783872}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1239783875
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60414,6 +60998,8 @@ MonoBehaviour:
   gridtile: {fileID: 1243011808}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1243011811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60577,6 +61163,8 @@ MonoBehaviour:
   gridtile: {fileID: 1246205056}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1246205059
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60736,6 +61324,8 @@ MonoBehaviour:
   gridtile: {fileID: 1249274184}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1249274187
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60895,6 +61485,8 @@ MonoBehaviour:
   gridtile: {fileID: 1251096431}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1251096434
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61051,6 +61643,8 @@ MonoBehaviour:
   gridtile: {fileID: 1251486986}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1251486989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61320,6 +61914,8 @@ MonoBehaviour:
   gridtile: {fileID: 1255569351}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1255569354
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61476,6 +62072,8 @@ MonoBehaviour:
   gridtile: {fileID: 1258478729}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1258478732
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61639,6 +62237,8 @@ MonoBehaviour:
   gridtile: {fileID: 1260914006}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1260914009
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61795,6 +62395,8 @@ MonoBehaviour:
   gridtile: {fileID: 1267679169}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1267679172
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61958,6 +62560,8 @@ MonoBehaviour:
   gridtile: {fileID: 1277496760}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1277496763
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62114,6 +62718,8 @@ MonoBehaviour:
   gridtile: {fileID: 1279191541}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1279191544
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62383,6 +62989,8 @@ MonoBehaviour:
   gridtile: {fileID: 1286049792}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1286049795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62645,6 +63253,8 @@ MonoBehaviour:
   gridtile: {fileID: 1293497010}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1293497013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62805,6 +63415,8 @@ MonoBehaviour:
   gridtile: {fileID: 1294199852}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1294199855
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62968,6 +63580,8 @@ MonoBehaviour:
   gridtile: {fileID: 1300198966}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1300198969
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63127,6 +63741,8 @@ MonoBehaviour:
   gridtile: {fileID: 1300548174}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1300548177
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63392,6 +64008,8 @@ MonoBehaviour:
   gridtile: {fileID: 1307037977}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1307037980
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63699,6 +64317,8 @@ MonoBehaviour:
   gridtile: {fileID: 1308950000}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1308950003
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63961,6 +64581,8 @@ MonoBehaviour:
   gridtile: {fileID: 1315994805}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1315994808
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64124,6 +64746,8 @@ MonoBehaviour:
   gridtile: {fileID: 1317680652}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1317680655
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64283,6 +64907,8 @@ MonoBehaviour:
   gridtile: {fileID: 1323107300}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1323107303
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64442,6 +65068,8 @@ MonoBehaviour:
   gridtile: {fileID: 1324974637}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1324974640
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64598,6 +65226,8 @@ MonoBehaviour:
   gridtile: {fileID: 1331842504}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1331842507
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64761,6 +65391,8 @@ MonoBehaviour:
   gridtile: {fileID: 1332409258}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1332409261
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64920,6 +65552,8 @@ MonoBehaviour:
   gridtile: {fileID: 1349810000}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1349810003
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65079,6 +65713,8 @@ MonoBehaviour:
   gridtile: {fileID: 1352506674}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1352506677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65238,6 +65874,8 @@ MonoBehaviour:
   gridtile: {fileID: 1353511170}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1353511173
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65397,6 +66035,8 @@ MonoBehaviour:
   gridtile: {fileID: 1354206004}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1354206007
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65553,6 +66193,8 @@ MonoBehaviour:
   gridtile: {fileID: 1355185660}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1355185663
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65716,6 +66358,8 @@ MonoBehaviour:
   gridtile: {fileID: 1357387471}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1357387474
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65872,6 +66516,8 @@ MonoBehaviour:
   gridtile: {fileID: 1357912419}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1357912422
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66035,6 +66681,8 @@ MonoBehaviour:
   gridtile: {fileID: 1359112760}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1359112763
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66197,6 +66845,8 @@ MonoBehaviour:
   gridtile: {fileID: 1366736542}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1366736545
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66466,6 +67116,8 @@ MonoBehaviour:
   gridtile: {fileID: 1370359839}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1370359842
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66625,6 +67277,8 @@ MonoBehaviour:
   gridtile: {fileID: 1370760179}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1370760182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66784,6 +67438,8 @@ MonoBehaviour:
   gridtile: {fileID: 1374830738}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1374830741
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67046,6 +67702,8 @@ MonoBehaviour:
   gridtile: {fileID: 1380615754}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1380615757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67209,6 +67867,8 @@ MonoBehaviour:
   gridtile: {fileID: 1386470046}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1386470049
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67365,6 +68025,8 @@ MonoBehaviour:
   gridtile: {fileID: 1397817754}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1397817757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67528,6 +68190,8 @@ MonoBehaviour:
   gridtile: {fileID: 1400458460}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1400458463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67687,6 +68351,8 @@ MonoBehaviour:
   gridtile: {fileID: 1401752427}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1401752430
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67843,6 +68509,8 @@ MonoBehaviour:
   gridtile: {fileID: 1402191350}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1402191353
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68112,6 +68780,8 @@ MonoBehaviour:
   gridtile: {fileID: 1405515074}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1405515077
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68271,6 +68941,8 @@ MonoBehaviour:
   gridtile: {fileID: 1406751047}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1406751050
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68436,6 +69108,8 @@ MonoBehaviour:
   gridtile: {fileID: 1412663146}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1412663149
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68595,6 +69269,8 @@ MonoBehaviour:
   gridtile: {fileID: 1417446845}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1417446848
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68751,6 +69427,8 @@ MonoBehaviour:
   gridtile: {fileID: 1419615366}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1419615369
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69055,6 +69733,8 @@ MonoBehaviour:
   gridtile: {fileID: 1426577409}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1426577412
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69214,6 +69894,8 @@ MonoBehaviour:
   gridtile: {fileID: 1428708558}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1428708561
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69373,6 +70055,8 @@ MonoBehaviour:
   gridtile: {fileID: 1429409102}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1429409105
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69741,6 +70425,8 @@ MonoBehaviour:
   gridtile: {fileID: 1438671407}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1438671410
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69901,6 +70587,8 @@ MonoBehaviour:
   gridtile: {fileID: 1446108993}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1446108996
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70170,6 +70858,8 @@ MonoBehaviour:
   gridtile: {fileID: 1457520663}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1457520666
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70329,6 +71019,8 @@ MonoBehaviour:
   gridtile: {fileID: 1459182979}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1459182982
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70485,6 +71177,8 @@ MonoBehaviour:
   gridtile: {fileID: 1462692261}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1462692264
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70648,6 +71342,8 @@ MonoBehaviour:
   gridtile: {fileID: 1462782151}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1462782154
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70804,6 +71500,8 @@ MonoBehaviour:
   gridtile: {fileID: 1464081479}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1464081482
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -71070,6 +71768,8 @@ MonoBehaviour:
   gridtile: {fileID: 1465879709}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1465879712
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -71445,6 +72145,8 @@ MonoBehaviour:
   gridtile: {fileID: 1472591834}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1472591837
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -71601,6 +72303,8 @@ MonoBehaviour:
   gridtile: {fileID: 1473066971}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1473066974
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -71764,6 +72468,8 @@ MonoBehaviour:
   gridtile: {fileID: 1473426669}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1473426672
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72029,6 +72735,8 @@ MonoBehaviour:
   gridtile: {fileID: 1478903903}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1478903906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72392,6 +73100,8 @@ MonoBehaviour:
   gridtile: {fileID: 1480398973}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1480398976
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72552,6 +73262,8 @@ MonoBehaviour:
   gridtile: {fileID: 1481261525}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1481261528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72712,6 +73424,8 @@ MonoBehaviour:
   gridtile: {fileID: 1486971712}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1486971715
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72981,6 +73695,8 @@ MonoBehaviour:
   gridtile: {fileID: 1490787245}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1490787248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73137,6 +73853,8 @@ MonoBehaviour:
   gridtile: {fileID: 1493132632}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1493132635
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73300,6 +74018,8 @@ MonoBehaviour:
   gridtile: {fileID: 1495671514}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1495671517
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73459,6 +74179,8 @@ MonoBehaviour:
   gridtile: {fileID: 1498215657}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1498215660
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73618,6 +74340,8 @@ MonoBehaviour:
   gridtile: {fileID: 1499278125}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1499278128
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73777,6 +74501,8 @@ MonoBehaviour:
   gridtile: {fileID: 1500307427}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1500307430
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73933,6 +74659,8 @@ MonoBehaviour:
   gridtile: {fileID: 1501375592}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1501375595
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74096,6 +74824,8 @@ MonoBehaviour:
   gridtile: {fileID: 1502438930}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1502438933
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74361,6 +75091,8 @@ MonoBehaviour:
   gridtile: {fileID: 1507671220}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1507671223
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74626,6 +75358,8 @@ MonoBehaviour:
   gridtile: {fileID: 1519807423}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1519807426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74785,6 +75519,8 @@ MonoBehaviour:
   gridtile: {fileID: 1528150946}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1528150949
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74944,6 +75680,8 @@ MonoBehaviour:
   gridtile: {fileID: 1529369582}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1529369585
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75103,6 +75841,8 @@ MonoBehaviour:
   gridtile: {fileID: 1530066416}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1530066419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75262,6 +76002,8 @@ MonoBehaviour:
   gridtile: {fileID: 1533722228}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1533722231
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75530,6 +76272,8 @@ MonoBehaviour:
   gridtile: {fileID: 1549607678}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1549607681
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75690,6 +76434,8 @@ MonoBehaviour:
   gridtile: {fileID: 1550291302}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1550291305
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75853,6 +76599,8 @@ MonoBehaviour:
   gridtile: {fileID: 1551314384}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1551314387
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76197,6 +76945,8 @@ MonoBehaviour:
   gridtile: {fileID: 1555038464}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1555038467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76468,6 +77218,8 @@ MonoBehaviour:
   gridtile: {fileID: 1580495286}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1580495289
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76627,6 +77379,8 @@ MonoBehaviour:
   gridtile: {fileID: 1585434581}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1585434584
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76786,6 +77540,8 @@ MonoBehaviour:
   gridtile: {fileID: 1589294769}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1589294772
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76945,6 +77701,8 @@ MonoBehaviour:
   gridtile: {fileID: 1595797684}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1595797687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -77104,6 +77862,8 @@ MonoBehaviour:
   gridtile: {fileID: 1596203285}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1596203288
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -77260,6 +78020,8 @@ MonoBehaviour:
   gridtile: {fileID: 1605159301}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1605159304
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -77423,6 +78185,8 @@ MonoBehaviour:
   gridtile: {fileID: 1607700117}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1607700120
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -77579,6 +78343,8 @@ MonoBehaviour:
   gridtile: {fileID: 1613270620}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1613270623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -77742,6 +78508,8 @@ MonoBehaviour:
   gridtile: {fileID: 1614250343}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1614250346
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78004,6 +78772,8 @@ MonoBehaviour:
   gridtile: {fileID: 1615866943}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1615866946
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78164,6 +78934,8 @@ MonoBehaviour:
   gridtile: {fileID: 1621240049}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1621240052
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78327,6 +79099,8 @@ MonoBehaviour:
   gridtile: {fileID: 1621548983}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1621548986
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78592,6 +79366,8 @@ MonoBehaviour:
   gridtile: {fileID: 1625583445}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1625583448
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78748,6 +79524,8 @@ MonoBehaviour:
   gridtile: {fileID: 1627103370}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1627103373
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78911,6 +79689,8 @@ MonoBehaviour:
   gridtile: {fileID: 1627294495}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1627294498
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79070,6 +79850,8 @@ MonoBehaviour:
   gridtile: {fileID: 1628695458}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1628695461
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79226,6 +80008,8 @@ MonoBehaviour:
   gridtile: {fileID: 1635992195}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1635992198
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79389,6 +80173,8 @@ MonoBehaviour:
   gridtile: {fileID: 1646732205}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1646732208
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79548,6 +80334,8 @@ MonoBehaviour:
   gridtile: {fileID: 1649816664}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1649816667
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79704,6 +80492,8 @@ MonoBehaviour:
   gridtile: {fileID: 1654068015}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1654068018
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79867,6 +80657,8 @@ MonoBehaviour:
   gridtile: {fileID: 1660499691}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1660499694
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80023,6 +80815,8 @@ MonoBehaviour:
   gridtile: {fileID: 1660551992}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1660551995
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80183,6 +80977,8 @@ MonoBehaviour:
   gridtile: {fileID: 1664017760}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1664017763
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80346,6 +81142,8 @@ MonoBehaviour:
   gridtile: {fileID: 1666257530}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1666257533
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80502,6 +81300,8 @@ MonoBehaviour:
   gridtile: {fileID: 1666766705}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1666766708
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80768,6 +81568,8 @@ MonoBehaviour:
   gridtile: {fileID: 1670161505}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1670161508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -81142,6 +81944,8 @@ MonoBehaviour:
   gridtile: {fileID: 1674648775}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1674648778
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -81301,6 +82105,8 @@ MonoBehaviour:
   gridtile: {fileID: 1674856506}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1674856509
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -81775,6 +82581,8 @@ MonoBehaviour:
   gridtile: {fileID: 1686439774}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1686439777
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82044,6 +82852,8 @@ MonoBehaviour:
   gridtile: {fileID: 1689685774}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1689685777
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82412,6 +83222,8 @@ MonoBehaviour:
   gridtile: {fileID: 1695637199}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1695637202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82578,6 +83390,8 @@ MonoBehaviour:
   gridtile: {fileID: 1699771387}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1699771390
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82844,6 +83658,8 @@ MonoBehaviour:
   gridtile: {fileID: 1700375637}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1700375640
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83007,6 +83823,8 @@ MonoBehaviour:
   gridtile: {fileID: 1701118011}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1701118014
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83272,6 +84090,8 @@ MonoBehaviour:
   gridtile: {fileID: 1706448423}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1706448426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83431,6 +84251,8 @@ MonoBehaviour:
   gridtile: {fileID: 1711569494}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1711569497
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83696,6 +84518,8 @@ MonoBehaviour:
   gridtile: {fileID: 1714083113}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1714083116
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83852,6 +84676,8 @@ MonoBehaviour:
   gridtile: {fileID: 1714618518}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1714618521
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84021,6 +84847,8 @@ MonoBehaviour:
   gridtile: {fileID: 1717712449}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1717712452
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84180,6 +85008,8 @@ MonoBehaviour:
   gridtile: {fileID: 1720837754}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1720837757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84339,6 +85169,8 @@ MonoBehaviour:
   gridtile: {fileID: 1722606025}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1722606028
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84601,6 +85433,8 @@ MonoBehaviour:
   gridtile: {fileID: 1723479827}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1723479830
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84764,6 +85598,8 @@ MonoBehaviour:
   gridtile: {fileID: 1725949392}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1725949395
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84923,6 +85759,8 @@ MonoBehaviour:
   gridtile: {fileID: 1727214268}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1727214271
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85085,6 +85923,8 @@ MonoBehaviour:
   gridtile: {fileID: 1729694055}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1729694058
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85248,6 +86088,8 @@ MonoBehaviour:
   gridtile: {fileID: 1731116204}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1731116207
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85404,6 +86246,8 @@ MonoBehaviour:
   gridtile: {fileID: 1731325195}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1731325198
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85567,6 +86411,8 @@ MonoBehaviour:
   gridtile: {fileID: 1731950901}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1731950904
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85832,6 +86678,8 @@ MonoBehaviour:
   gridtile: {fileID: 1739685548}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1739685551
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85988,6 +86836,8 @@ MonoBehaviour:
   gridtile: {fileID: 1739838931}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1739838934
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -86257,6 +87107,8 @@ MonoBehaviour:
   gridtile: {fileID: 1746584026}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1746584029
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -86519,6 +87371,8 @@ MonoBehaviour:
   gridtile: {fileID: 1750091803}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1750091806
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -86973,6 +87827,8 @@ MonoBehaviour:
   gridtile: {fileID: 1758116870}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1758116873
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87226,6 +88082,8 @@ MonoBehaviour:
   gridtile: {fileID: 1773757201}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1773757204
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87385,6 +88243,8 @@ MonoBehaviour:
   gridtile: {fileID: 1775006228}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1775006231
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87647,6 +88507,8 @@ MonoBehaviour:
   gridtile: {fileID: 1786726480}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1786726483
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87810,6 +88672,8 @@ MonoBehaviour:
   gridtile: {fileID: 1788227298}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1788227301
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87969,6 +88833,8 @@ MonoBehaviour:
   gridtile: {fileID: 1793526434}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1793526437
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88128,6 +88994,8 @@ MonoBehaviour:
   gridtile: {fileID: 1794294480}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1794294483
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88287,6 +89155,8 @@ MonoBehaviour:
   gridtile: {fileID: 1795362110}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1795362113
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88446,6 +89316,8 @@ MonoBehaviour:
   gridtile: {fileID: 1799169972}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1799169975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88605,6 +89477,8 @@ MonoBehaviour:
   gridtile: {fileID: 1799649859}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1799649862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88856,6 +89730,8 @@ MonoBehaviour:
   gridtile: {fileID: 1805413149}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1805413152
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89227,6 +90103,8 @@ MonoBehaviour:
   gridtile: {fileID: 1810566761}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1810566764
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89383,6 +90261,8 @@ MonoBehaviour:
   gridtile: {fileID: 1814435792}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1814435795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89543,6 +90423,8 @@ MonoBehaviour:
   gridtile: {fileID: 1816341890}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1816341893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89703,6 +90585,8 @@ MonoBehaviour:
   gridtile: {fileID: 1820480950}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1820480953
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89866,6 +90750,8 @@ MonoBehaviour:
   gridtile: {fileID: 1828762412}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1828762415
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90025,6 +90911,8 @@ MonoBehaviour:
   gridtile: {fileID: 1830882324}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1830882327
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90184,6 +91072,8 @@ MonoBehaviour:
   gridtile: {fileID: 1836481250}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1836481253
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90340,6 +91230,8 @@ MonoBehaviour:
   gridtile: {fileID: 1837904417}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1837904420
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90503,6 +91395,8 @@ MonoBehaviour:
   gridtile: {fileID: 1841900535}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1841900538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90662,6 +91556,8 @@ MonoBehaviour:
   gridtile: {fileID: 1842110221}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1842110224
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90821,6 +91717,8 @@ MonoBehaviour:
   gridtile: {fileID: 1842970440}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1842970443
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90980,6 +91878,8 @@ MonoBehaviour:
   gridtile: {fileID: 1846218745}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1846218748
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91454,6 +92354,8 @@ MonoBehaviour:
   gridtile: {fileID: 1858173180}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1858173183
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91645,6 +92547,8 @@ MonoBehaviour:
   gridtile: {fileID: 1863232995}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1863232998
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91808,6 +92712,8 @@ MonoBehaviour:
   gridtile: {fileID: 1869471181}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1869471184
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92073,6 +92979,8 @@ MonoBehaviour:
   gridtile: {fileID: 1872672925}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1872672928
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92232,6 +93140,8 @@ MonoBehaviour:
   gridtile: {fileID: 1873797591}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1873797594
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92388,6 +93298,8 @@ MonoBehaviour:
   gridtile: {fileID: 1874146767}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1874146770
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92548,6 +93460,8 @@ MonoBehaviour:
   gridtile: {fileID: 1875760981}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1875760984
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92708,6 +93622,8 @@ MonoBehaviour:
   gridtile: {fileID: 1877764169}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1877764172
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92871,6 +93787,8 @@ MonoBehaviour:
   gridtile: {fileID: 1880511558}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1880511561
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93027,6 +93945,8 @@ MonoBehaviour:
   gridtile: {fileID: 1880864240}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1880864243
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93190,6 +94110,8 @@ MonoBehaviour:
   gridtile: {fileID: 1883127559}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1883127562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93349,6 +94271,8 @@ MonoBehaviour:
   gridtile: {fileID: 1887419383}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1887419386
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93508,6 +94432,8 @@ MonoBehaviour:
   gridtile: {fileID: 1895576993}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1895576996
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93664,6 +94590,8 @@ MonoBehaviour:
   gridtile: {fileID: 1895819601}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1895819604
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93827,6 +94755,8 @@ MonoBehaviour:
   gridtile: {fileID: 1897380662}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1897380665
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93986,6 +94916,8 @@ MonoBehaviour:
   gridtile: {fileID: 1897483551}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1897483554
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94145,6 +95077,8 @@ MonoBehaviour:
   gridtile: {fileID: 1898961047}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1898961050
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94410,6 +95344,8 @@ MonoBehaviour:
   gridtile: {fileID: 1906735184}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1906735187
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94569,6 +95505,8 @@ MonoBehaviour:
   gridtile: {fileID: 1907769790}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1907769793
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94834,6 +95772,8 @@ MonoBehaviour:
   gridtile: {fileID: 1912481845}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1912481848
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94993,6 +95933,8 @@ MonoBehaviour:
   gridtile: {fileID: 1918640535}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1918640538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95258,6 +96200,8 @@ MonoBehaviour:
   gridtile: {fileID: 1922271192}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1922271195
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95414,6 +96358,8 @@ MonoBehaviour:
   gridtile: {fileID: 1927000981}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1927000984
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95577,6 +96523,8 @@ MonoBehaviour:
   gridtile: {fileID: 1929213324}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1929213327
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95736,6 +96684,8 @@ MonoBehaviour:
   gridtile: {fileID: 1932609375}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1932609378
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95895,6 +96845,8 @@ MonoBehaviour:
   gridtile: {fileID: 1936141940}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1936141943
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96051,6 +97003,8 @@ MonoBehaviour:
   gridtile: {fileID: 1938825954}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1938825957
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96532,6 +97486,8 @@ MonoBehaviour:
   gridtile: {fileID: 1952521859}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1952521862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96691,6 +97647,8 @@ MonoBehaviour:
   gridtile: {fileID: 1959548097}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1959548100
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96953,6 +97911,8 @@ MonoBehaviour:
   gridtile: {fileID: 1963119554}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1963119557
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97122,6 +98082,8 @@ MonoBehaviour:
   gridtile: {fileID: 1965421352}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1965421355
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97287,6 +98249,8 @@ MonoBehaviour:
   gridtile: {fileID: 1968580276}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1968580279
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97443,6 +98407,8 @@ MonoBehaviour:
   gridtile: {fileID: 1969587877}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1969587880
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97606,6 +98572,8 @@ MonoBehaviour:
   gridtile: {fileID: 1970972151}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1970972154
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97765,6 +98733,8 @@ MonoBehaviour:
   gridtile: {fileID: 1971028480}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1971028483
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97924,6 +98894,8 @@ MonoBehaviour:
   gridtile: {fileID: 1974208702}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1974208705
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98398,6 +99370,8 @@ MonoBehaviour:
   gridtile: {fileID: 1990960062}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &1990960065
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98876,6 +99850,8 @@ MonoBehaviour:
   gridtile: {fileID: 2008079905}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2008079908
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99036,6 +100012,8 @@ MonoBehaviour:
   gridtile: {fileID: 2008273904}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2008273907
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99199,6 +100177,8 @@ MonoBehaviour:
   gridtile: {fileID: 2013078065}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2013078068
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99358,6 +100338,8 @@ MonoBehaviour:
   gridtile: {fileID: 2018913374}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2018913377
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99517,6 +100499,8 @@ MonoBehaviour:
   gridtile: {fileID: 2022101625}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2022101628
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99673,6 +100657,8 @@ MonoBehaviour:
   gridtile: {fileID: 2023180598}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2023180601
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99836,6 +100822,8 @@ MonoBehaviour:
   gridtile: {fileID: 2024069894}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2024069897
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100101,6 +101089,8 @@ MonoBehaviour:
   gridtile: {fileID: 2030178248}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2030178251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100260,6 +101250,8 @@ MonoBehaviour:
   gridtile: {fileID: 2030367170}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2030367173
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100416,6 +101408,8 @@ MonoBehaviour:
   gridtile: {fileID: 2031097485}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2031097488
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100585,6 +101579,8 @@ MonoBehaviour:
   gridtile: {fileID: 2035691812}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2035691815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100744,6 +101740,8 @@ MonoBehaviour:
   gridtile: {fileID: 2039199357}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2039199360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100903,6 +101901,8 @@ MonoBehaviour:
   gridtile: {fileID: 2055070809}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2055070812
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101062,6 +102062,8 @@ MonoBehaviour:
   gridtile: {fileID: 2057150372}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2057150375
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101218,6 +102220,8 @@ MonoBehaviour:
   gridtile: {fileID: 2059707286}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2059707289
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101381,6 +102385,8 @@ MonoBehaviour:
   gridtile: {fileID: 2060862581}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2060862584
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101646,6 +102652,8 @@ MonoBehaviour:
   gridtile: {fileID: 2067263796}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2067263799
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101908,6 +102916,8 @@ MonoBehaviour:
   gridtile: {fileID: 2069272859}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2069272862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102174,6 +103184,8 @@ MonoBehaviour:
   gridtile: {fileID: 2076247197}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2076247200
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102546,6 +103558,8 @@ MonoBehaviour:
   gridtile: {fileID: 2092732234}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2092732237
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102709,6 +103723,8 @@ MonoBehaviour:
   gridtile: {fileID: 2100005169}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2100005172
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102868,6 +103884,8 @@ MonoBehaviour:
   gridtile: {fileID: 2101029324}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2101029327
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103027,6 +104045,8 @@ MonoBehaviour:
   gridtile: {fileID: 2102060776}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2102060779
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103292,6 +104312,8 @@ MonoBehaviour:
   gridtile: {fileID: 2105123304}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2105123307
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103451,6 +104473,8 @@ MonoBehaviour:
   gridtile: {fileID: 2105856142}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2105856145
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103607,6 +104631,8 @@ MonoBehaviour:
   gridtile: {fileID: 2109958443}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2109958446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103767,6 +104793,8 @@ MonoBehaviour:
   gridtile: {fileID: 2111342125}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2111342128
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103930,6 +104958,8 @@ MonoBehaviour:
   gridtile: {fileID: 2111391279}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2111391282
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104089,6 +105119,8 @@ MonoBehaviour:
   gridtile: {fileID: 2111664709}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2111664712
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104354,6 +105386,8 @@ MonoBehaviour:
   gridtile: {fileID: 2112200256}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2112200259
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104510,6 +105544,8 @@ MonoBehaviour:
   gridtile: {fileID: 2113666446}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2113666449
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104673,6 +105709,8 @@ MonoBehaviour:
   gridtile: {fileID: 2116461054}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2116461057
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104832,6 +105870,8 @@ MonoBehaviour:
   gridtile: {fileID: 2120757617}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2120757620
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104988,6 +106028,8 @@ MonoBehaviour:
   gridtile: {fileID: 2124250168}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2124250171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105151,6 +106193,8 @@ MonoBehaviour:
   gridtile: {fileID: 2126813338}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2126813341
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105416,6 +106460,8 @@ MonoBehaviour:
   gridtile: {fileID: 2132295449}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2132295452
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105572,6 +106618,8 @@ MonoBehaviour:
   gridtile: {fileID: 2137386964}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2137386967
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105735,6 +106783,8 @@ MonoBehaviour:
   gridtile: {fileID: 2137742887}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2137742890
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105891,6 +106941,8 @@ MonoBehaviour:
   gridtile: {fileID: 2137919721}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2137919724
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106054,6 +107106,8 @@ MonoBehaviour:
   gridtile: {fileID: 2139876668}
   gridGenerator: {fileID: 83224939}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2139876671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106210,6 +107264,8 @@ MonoBehaviour:
   gridtile: {fileID: 2145332666}
   gridGenerator: {fileID: 920892963}
   isHighlighted: 0
+  isAttackTarget: 0
+  fatalMarked: 0
 --- !u!114 &2145332669
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -109225,7 +110281,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sceneId: 1573724156
   serverOnly: 0
-  m_AssetId: e0e260de2db7298488f2d1766ffb4266
+  m_AssetId: 
   hasSpawned: 0
 --- !u!224 &4791837601727707923
 RectTransform:
