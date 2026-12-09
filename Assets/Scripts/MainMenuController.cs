@@ -29,6 +29,7 @@ public class MainMenuController : MonoBehaviour
     void Start()
     {
         AddCpuButton();
+        AddHowToPlayButton();
 
         if (AutoHost)
         {
@@ -38,6 +39,35 @@ public class MainMenuController : MonoBehaviour
         else if (!string.IsNullOrEmpty(RejoinAddress) && RejoinAttempts > 0)
         {
             StartCoroutine(RejoinSoon());
+        }
+    }
+
+    // A "How to Play" button at the bottom of the menu (a copy of the Host
+    // button) that opens the paged guide (HowToPlay).
+    void AddHowToPlayButton()
+    {
+        GameObject host = GameObject.Find("HostButton");
+        if (host == null || GameObject.Find("HowToPlayButton") != null) return;
+
+        GameObject help = Instantiate(host, host.transform.parent);
+        help.name = "HowToPlayButton";
+        LayoutGroup layout = host.transform.parent.GetComponent<LayoutGroup>();
+        if (layout != null)
+        {
+            help.transform.SetAsLastSibling(); // under the IP address box
+            ((RectTransform)layout.transform).sizeDelta += new Vector2(0f, 126f); // room for one more button
+        }
+
+        Text label = help.GetComponentInChildren<Text>(true);
+        if (label != null) label.text = "How to Play";
+        TMP_Text tmpLabel = help.GetComponentInChildren<TMP_Text>(true);
+        if (tmpLabel != null) tmpLabel.text = "How to Play";
+
+        Button button = help.GetComponent<Button>();
+        if (button != null)
+        {
+            button.onClick = new Button.ButtonClickedEvent(); // drop the copied HostDuel call
+            button.onClick.AddListener(HowToPlay.Open);
         }
     }
 
