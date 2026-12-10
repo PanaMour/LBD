@@ -305,6 +305,7 @@ public class PlayerManager : NetworkBehaviour
         // your own hand is along the bottom.
         if (EnemyArea != null && EnemyArea.GetComponent<HandLayout>() == null) EnemyArea.AddComponent<HandLayout>();
         HoneyGround.Ensure(); // honey on the floor while Honey Snare is active
+        DeckCounter.Ensure(); // "Deck: N" next to each LP icon
         PlayerYard = GameObject.Find("PlayerYard");
         EnemyYard = GameObject.Find("EnemyYard");
 
@@ -350,79 +351,96 @@ public class PlayerManager : NetworkBehaviour
         }
     }
 
+    // ---- the player's deck ----
+    // Each player plays their own 20-30 card deck (see Decks). The server keeps
+    // it shuffled here and every draw takes the top card. Having to draw from
+    // an empty deck loses the duel.
+
+    [System.NonSerialized] List<int> serverDeck;
+    [SyncVar] public int deckCount = -1; // cards left (shown on both screens); -1 = not set yet
+
+    [Command]
+    void CmdRegisterDeck(int[] cards)
+    {
+        ServerSetDeck(cards);
+    }
+
+    // Sets this player's deck for the match (once). An illegal deck -- e.g. from
+    // a modified game -- is replaced by the starter deck.
+    public void ServerSetDeck(int[] cards)
+    {
+        if (!NetworkServer.active || serverDeck != null) return;
+        string problem = Decks.Problem(cards);
+        if (problem != null)
+        {
+            Debug.Log("[SERVER] Deck refused (" + problem + "): using the starter deck.");
+            cards = Decks.Starter;
+        }
+        serverDeck = new List<int>(cards);
+        for (int i = serverDeck.Count - 1; i > 0; i--) // shuffle
+        {
+            int j = Random.Range(0, i + 1);
+            int tmp = serverDeck[i]; serverDeck[i] = serverDeck[j]; serverDeck[j] = tmp;
+        }
+        deckCount = serverDeck.Count;
+    }
+
+    // Draws the top card into this player's hand; false if the deck was empty
+    // (which loses the duel).
+    bool ServerDrawFromDeck()
+    {
+        if (serverDeck == null) ServerSetDeck(Decks.Starter);
+        if (serverDeck.Count == 0)
+        {
+            ServerDeckOut();
+            return false;
+        }
+        int code = serverDeck[serverDeck.Count - 1];
+        serverDeck.RemoveAt(serverDeck.Count - 1);
+        deckCount = serverDeck.Count;
+
+        GameObject prefab;
+        switch (Decks.KindOf(code))
+        {
+            case Decks.MonsterKind: prefab = Card; Card.GetComponent<ThisCard>().thisId = Decks.IdOf(code); break;
+            case Decks.MagicKind: prefab = Magic; Magic.GetComponent<ThisMagic>().thisId = Decks.IdOf(code); break;
+            default: prefab = Action; Action.GetComponent<ThisAction>().thisId = Decks.IdOf(code); break;
+        }
+        GameObject card = Instantiate(prefab, new Vector2(0, 0), Quaternion.identity);
+        NetworkServer.Spawn(card, connectionToClient);
+        RpcShowCard(card, "Dealt", 0);
+        return true;
+    }
+
+    // Had to draw from an empty deck: this player loses.
+    void ServerDeckOut()
+    {
+        if (GameManager.IsGameOver) return;
+        Debug.Log("[SERVER] Deck out: a player had no card to draw.");
+        RpcDeckOut();
+        float lp = connectionToClient == NetworkServer.localConnection ? PlayerLP.staticLP : OpponentLP.staticLP;
+        RpcGMChangeLP(Mathf.CeilToInt(lp), 0); // their LP to 0: the normal game-over path
+    }
+
+    [ClientRpc]
+    void RpcDeckOut()
+    {
+        TurnBanner.ShowText(hasAuthority ? "YOU RAN OUT OF CARDS" : "OPPONENT RAN OUT OF CARDS", new Color(1f, 0.45f, 0.4f));
+    }
+
     IEnumerator DealFiveCards()
     {
         for (int i = 0; i < 5; i++)
         {
             yield return new WaitForSeconds(1);
-            int r = Random.Range(0, 87);
-            if (r < 60)
-            {
-                Card.GetComponent<ThisCard>().thisId = RandomDeckMonsterId();
-                GameObject card = Instantiate(Card, new Vector2(0, 0), Quaternion.identity);
-                NetworkServer.Spawn(card, connectionToClient);
-                RpcShowCard(card, "Dealt", 0);
-            }
-            else if (r >= 60 && r<83)
-            {
-                Magic.GetComponent<ThisMagic>().thisId = RandomDeckMagicId();
-                GameObject card = Instantiate(Magic, new Vector2(0, 0), Quaternion.identity);
-                NetworkServer.Spawn(card, connectionToClient);
-                RpcShowCard(card, "Dealt", 0);
-            }
-            else if (r >= 83)
-            {
-                Action.GetComponent<ThisAction>().thisId = Random.Range(1, 6);
-                GameObject card = Instantiate(Action, new Vector2(0, 0), Quaternion.identity);
-                NetworkServer.Spawn(card, connectionToClient);
-                RpcShowCard(card, "Dealt", 0);
-            }
+            if (!ServerDrawFromDeck()) yield break;
         }
-    }
-
-    // Deck draws exclude Labyrinth cards: those only come from treasure
-    // chests (ServerCollectTreasure).
-    static int RandomDeckMonsterId()
-    {
-        var ids = new HashSet<int>();
-        foreach (Card c in CardDataBase.cardList)
-            if (c.id > 0 && c.type != Type.Labyrinth) ids.Add(c.id);
-        return new List<int>(ids)[Random.Range(0, ids.Count)];
-    }
-
-    static int RandomDeckMagicId()
-    {
-        var ids = new HashSet<int>();
-        foreach (Magic m in MagicDataBase.magicList)
-            if (m.id > 0 && m.magicType != MagicType.Labyrinth) ids.Add(m.id);
-        return new List<int>(ids)[Random.Range(0, ids.Count)];
     }
 
     IEnumerator DrawCard()
     {
         yield return new WaitForSeconds(1);
-        int r = Random.Range(0, 87);
-        if (r < 60)
-        {
-            Card.GetComponent<ThisCard>().thisId = RandomDeckMonsterId();
-            GameObject card = Instantiate(Card, new Vector2(0, 0), Quaternion.identity);
-            NetworkServer.Spawn(card, connectionToClient);
-            RpcShowCard(card, "Dealt", 0);
-        }
-        else if (r >= 60 && r <83)
-        {
-            Magic.GetComponent<ThisMagic>().thisId = RandomDeckMagicId();
-            GameObject card = Instantiate(Magic, new Vector2(0, 0), Quaternion.identity);
-            NetworkServer.Spawn(card, connectionToClient);
-            RpcShowCard(card, "Dealt", 0);
-        }
-        else if (r >= 83)
-        {
-            Action.GetComponent<ThisAction>().thisId = Random.Range(1, 6);
-            GameObject card = Instantiate(Action, new Vector2(0, 0), Quaternion.identity);
-            NetworkServer.Spawn(card, connectionToClient);
-            RpcShowCard(card, "Dealt", 0);
-        }
+        ServerDrawFromDeck();
     }
 
     public void OnDrawPhaseClicked()
@@ -832,6 +850,7 @@ public class PlayerManager : NetworkBehaviour
     {
         base.OnStartLocalPlayer();
         MainMenuController.RejoinAddress = null; // joined: a pending rematch rejoin is done
+        CmdRegisterDeck(Decks.ActiveDeck()); // the deck chosen in the Deck Builder (or the starter deck)
         if (isClientOnly) TurnBanner.Show(true); // the joining player moves first
         WaitingForTrapAnswer = false; // a new match never starts frozen
         if (isClientOnly) CmdRequestMazeLayout();

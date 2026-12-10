@@ -52,6 +52,7 @@ public class CpuPlayer : MonoBehaviour
         player.name = "CPU Player";
         NetworkServer.AddPlayerForConnection(conn, player);
         player.AddComponent<CpuPlayer>();
+        player.GetComponent<PlayerManager>().ServerSetDeck(Decks.RoboGuardian); // its own fixed deck
         CpuAvatar.Create(); // its giant Robo-Guardian behind the board
         Debug.Log("[CPU] Opponent joined.");
     }

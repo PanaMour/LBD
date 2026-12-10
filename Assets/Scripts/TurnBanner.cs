@@ -20,6 +20,17 @@ public class TurnBanner : MonoBehaviour
 
     public static void Show(bool myTurn)
     {
+        Show(myTurn ? "YOUR TURN" : "OPPONENT'S TURN", myTurn ? 86 : 64, myTurn ? MineColor : TheirsColor, myTurn ? "turn_yours" : "turn_theirs");
+    }
+
+    // Any other big announcement, in the same sweep (e.g. "YOU RAN OUT OF CARDS").
+    public static void ShowText(string text, Color color)
+    {
+        Show(text, 64, color, "destroy");
+    }
+
+    static void Show(string text, int fontSize, Color color, string sound)
+    {
         GameObject main = GameObject.Find("Main Canvas");
         Canvas canvas = main != null ? main.GetComponent<Canvas>() : null;
         if (canvas == null) return;
@@ -51,20 +62,20 @@ public class TurnBanner : MonoBehaviour
         banner.labelRect.sizeDelta = new Vector2(1200f, StripHeight);
 
         banner.label = textObj.AddComponent<Text>();
-        banner.label.text = myTurn ? "YOUR TURN" : "OPPONENT'S TURN";
+        banner.label.text = text;
         banner.label.font = AnyUIFont();
-        banner.label.fontSize = myTurn ? 86 : 64;
+        banner.label.fontSize = fontSize;
         banner.label.fontStyle = FontStyle.Bold;
         banner.label.alignment = TextAnchor.MiddleCenter;
         banner.label.horizontalOverflow = HorizontalWrapMode.Overflow;
         banner.label.verticalOverflow = VerticalWrapMode.Overflow;
-        banner.label.color = myTurn ? MineColor : TheirsColor;
+        banner.label.color = color;
         banner.label.raycastTarget = false;
         Outline outline = textObj.AddComponent<Outline>();
         outline.effectColor = new Color(0f, 0f, 0f, 0.85f);
         outline.effectDistance = new Vector2(3f, -3f);
 
-        SoundFX.Play(myTurn ? "turn_yours" : "turn_theirs", 0.8f, 0f);
+        SoundFX.Play(sound, 0.8f, 0f);
         banner.StartCoroutine(banner.Run());
     }
 

@@ -18,6 +18,14 @@ public class ActionDataBase : NetworkBehaviour
     }
     private void Awake()
     {
+        Load();
+    }
+
+    // Fills the list once. Callable before any game has started (e.g. the
+    // main menu's Deck Builder); later calls (every match) do nothing.
+    public static void Load()
+    {
+        if (actionList.Count > 0) return;
         actionList.Add(new Action(0, "None", "None","None", Resources.Load<Sprite>("noimg"), "None"));
         actionList.Add(new Action(1, "Echo of Silence", "When an opponent's monster declares an attack, send 1 card from your hand to the Graveyard.","The attacking monster loses 100 ATK for each monster in your Graveyard until the end of the battle.", Resources.Load<Sprite>("echo_of_silence"), "Action"));
         actionList.Add(new Action(2, "Phantom Binding", "When a monster you control is destroyed by battle.", "The monster that destroyed it gains the property 'Immobile'.", Resources.Load<Sprite>("phantom_binding"), "Action"));

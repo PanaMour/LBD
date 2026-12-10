@@ -18,6 +18,14 @@ public class MagicDataBase : NetworkBehaviour
     }
     private void Awake()
     {
+        Load();
+    }
+
+    // Fills the list once. Callable before any game has started (e.g. the
+    // main menu's Deck Builder); later calls (every match) do nothing.
+    public static void Load()
+    {
+        if (magicList.Count > 0) return;
         magicList.Add(new Magic(0, "None", "None", Resources.Load<Sprite>("noimg"), "None", MagicTargetType.None, 0, 0, 0, 0,false,false,false,false,0,MagicType.Normal));
         magicList.Add(new Magic(1, "Mooyan Curry", "Gain 200 Life Points.", Resources.Load<Sprite>("soupitsa"), "Magic", MagicTargetType.None, 0, 0, 200, 0,false, false, false, false, 0, MagicType.Normal));
         magicList.Add(new Magic(2, "Pot of Greed", "Draw 2 cards.", Resources.Load<Sprite>("pot"), "Magic", MagicTargetType.None, 2, 0, 0, 0,false, false, false, false, 0, MagicType.Normal));

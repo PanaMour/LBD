@@ -27,6 +27,14 @@ public class CardDataBase : NetworkBehaviour
     }
     private void Awake()
     {
+        Load();
+    }
+
+    // Fills the list once. Callable before any game has started (e.g. the
+    // main menu's Deck Builder); later calls (every match) do nothing.
+    public static void Load()
+    {
+        if (cardList.Count > 0) return;
         cardList.Add(new Card(0, "None", 10, 0, 0, Type.Labyrinth, Attribute.Labyrinth, Property.None, "None", Resources.Load <Sprite>("noimg"), Resources.Load<GameObject>("TestMonster"), "None", 0, 0, false, 0, false));
         cardList.Add(new Card(3, "Pixel Monster", 5, 1800, 150, Type.Animal, Attribute.Radiant, Property.None, "Found in GoogleSearch Results®", Resources.Load<Sprite>("pixel_monster"), Resources.Load<GameObject>("pixel_monster"), "Red", 0, 0, false, 0, true));
         cardList.Add(new Card(7, "Spider Snowman", 4, 1150,900, Type.Bug, Attribute.Ice, Property.None, "A snowman got bitten by a spider and transformed into this monstrosity.", Resources.Load<Sprite>("spider_snowman"), Resources.Load<GameObject>("spider_snowman"), "Brown", 0, 0, false, 0, true));

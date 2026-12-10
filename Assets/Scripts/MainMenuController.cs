@@ -30,6 +30,7 @@ public class MainMenuController : MonoBehaviour
     {
         AddCpuButton();
         AddHowToPlayButton();
+        AddMenuButton("DeckBuilderButton", "Deck Builder", DeckBuilder.Open);
 
         if (AutoHost)
         {
@@ -39,6 +40,34 @@ public class MainMenuController : MonoBehaviour
         else if (!string.IsNullOrEmpty(RejoinAddress) && RejoinAttempts > 0)
         {
             StartCoroutine(RejoinSoon());
+        }
+    }
+
+    // Another menu button at the bottom (a copy of the Host button).
+    void AddMenuButton(string objectName, string text, UnityEngine.Events.UnityAction onClick)
+    {
+        GameObject host = GameObject.Find("HostButton");
+        if (host == null || GameObject.Find(objectName) != null) return;
+
+        GameObject extra = Instantiate(host, host.transform.parent);
+        extra.name = objectName;
+        LayoutGroup layout = host.transform.parent.GetComponent<LayoutGroup>();
+        if (layout != null)
+        {
+            extra.transform.SetAsLastSibling();
+            ((RectTransform)layout.transform).sizeDelta += new Vector2(0f, 126f); // room for one more button
+        }
+
+        Text label = extra.GetComponentInChildren<Text>(true);
+        if (label != null) label.text = text;
+        TMP_Text tmpLabel = extra.GetComponentInChildren<TMP_Text>(true);
+        if (tmpLabel != null) tmpLabel.text = text;
+
+        Button button = extra.GetComponent<Button>();
+        if (button != null)
+        {
+            button.onClick = new Button.ButtonClickedEvent(); // drop the copied HostDuel call
+            button.onClick.AddListener(onClick);
         }
     }
 

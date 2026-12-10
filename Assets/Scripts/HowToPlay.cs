@@ -17,7 +17,8 @@ public class HowToPlay : MonoBehaviour
             "Lead your monsters through the maze, beat the monsters in your way and strike your opponent's base." },
 
         new[] { "Your Turn",
-            "<b>1. Draw.</b> On your first turn press <b>Draw Cards</b> for your opening hand of 5. After that you draw 1 card each turn.\n\n" +
+            "<b>1. Draw</b> from your deck. On your first turn press <b>Draw Cards</b> for your opening hand of 5. After that you draw 1 card each turn. " +
+            "If you have to draw from an <b>empty deck, you lose</b> (the count is next to your LP).\n\n" +
             "<b>2. Summon</b> one monster per turn: drag a monster card onto one of your monster zones, choose <b>Attack</b> or <b>Defense</b>, then pick a lit square in your Card Base.\n" +
             "Monsters with <b>5 or more stars</b> need a <b>tribute</b>: drag them onto one of your monsters already on the field, which is sent to the Graveyard to pay for them.\n\n" +
             "<b>3. Play cards, move and attack</b> (next pages), then press <b>End Turn</b>." },
@@ -51,7 +52,8 @@ public class HowToPlay : MonoBehaviour
             "• <b>Space</b> or the <b>mouse wheel</b> switches between the table view and the board view.\n" +
             "• <b>Right-click</b> cancels choosing a target.\n" +
             "• <b>M</b> (or the corner button) mutes the sound.\n\n" +
-            "<b>New to LBD?</b> Pick <b>VS CPU</b> on the main menu and practise against the Robo-Guardian. Then <b>Host</b> a duel and have a friend <b>Join</b> with your IP address." },
+            "<b>New to LBD?</b> Pick <b>VS CPU</b> on the main menu and practise against the Robo-Guardian with the Starter Deck. " +
+            "Then build your own 20-30 card deck (up to 3 copies of a card) in the <b>Deck Builder</b>, <b>Host</b> a duel and have a friend <b>Join</b> with your IP address." },
     };
 
     static HowToPlay open;
