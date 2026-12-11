@@ -31,6 +31,7 @@ public class MainMenuController : MonoBehaviour
         AddCpuButton();
         AddHowToPlayButton();
         AddMenuButton("DeckBuilderButton", "Deck Builder", DeckBuilder.Open);
+        DeckPicker.Create(); // "< Deck: ... >" under the buttons
 
         if (AutoHost)
         {

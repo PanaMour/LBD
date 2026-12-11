@@ -56,10 +56,14 @@ public class DeckBuilder : MonoBehaviour
         open.Build();
     }
 
+    // Fired after the Deck Builder closes (the main menu's DeckPicker refreshes).
+    public static event System.Action Closed;
+
     public static void Close()
     {
         if (open != null) Destroy(open.gameObject);
         open = null;
+        Closed?.Invoke();
     }
 
     void Update()
