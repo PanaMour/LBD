@@ -970,11 +970,34 @@ public class PlayerManager : NetworkBehaviour
     public void ServerDealOpeningHand()
     {
         if (!NetworkServer.active) return;
+        if (QueueDrawUntilCalm(true)) return;
         if (ServerReject("Opening hand", ServerTurnProblem() ?? (serverDealtHand || serverDrewThisTurn ? "already drawn" : null))) return;
         serverDealtHand = true;
         serverDrewThisTurn = true;
         StartCoroutine(DealFiveCards());
         RpcGMChangeState("Draw Card");
+    }
+
+    // A draw asked for while a trap is being answered or shown (e.g. the
+    // opponent's Honey Snare springing as this turn starts) waits for it and
+    // then happens, instead of being refused: the player's screen has already
+    // marked its draw as done and wouldn't let them ask again.
+    bool serverDrawQueued;
+
+    bool QueueDrawUntilCalm(bool openingHand)
+    {
+        if (serverDrawQueued || ServerTurnProblem() != "waiting on a trap answer") return false;
+        serverDrawQueued = true;
+        StartCoroutine(DrawWhenCalm(openingHand));
+        return true;
+    }
+
+    IEnumerator DrawWhenCalm(bool openingHand)
+    {
+        while (LabyrinthObject.AnyAttackAwaitingTrap() && !GameManager.IsGameOver)
+            yield return new WaitForSeconds(0.2f);
+        serverDrawQueued = false;
+        if (openingHand) ServerDealOpeningHand(); else ServerDrawCard(); // checked again (still their turn?)
     }
 
     [Command]
@@ -986,6 +1009,7 @@ public class PlayerManager : NetworkBehaviour
     public void ServerDrawCard()
     {
         if (!NetworkServer.active) return;
+        if (QueueDrawUntilCalm(false)) return;
         if (serverDrewThisTurn && serverSpellDraws > 0 && ServerTurnProblem() == null)
         {
             serverSpellDraws--; // a draw spell's card
