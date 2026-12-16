@@ -11,6 +11,15 @@ public class ActionDataBase : NetworkBehaviour
 
     public static List<Action> actionList = new List<Action>();
 
+    // Look cards up by id, never by list position: ids don't have to be
+    // consecutive. Returns null for an unknown id.
+    public static Action GetAction(int id)
+    {
+        foreach (Action a in actionList)
+            if (a.id == id) return a;
+        return null;
+    }
+
     private void Start()
     {
         GameManager = GameObject.Find("GameManager").GetComponent<GameManager>();

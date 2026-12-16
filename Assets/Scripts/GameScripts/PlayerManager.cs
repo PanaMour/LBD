@@ -1619,11 +1619,7 @@ public class PlayerManager : NetworkBehaviour
         Debug.Log("[SERVER] " + magic.magicName + " left the field: its effect on " + tc.cardName + " was undone.");
     }
 
-    public static Magic MagicData(int id)
-    {
-        foreach (Magic m in MagicDataBase.magicList) if (m.id == id) return m;
-        return null;
-    }
+    public static Magic MagicData(int id) => MagicDataBase.GetMagic(id);
 
     // A spell without a target has done its job: it goes to the Graveyard
     // and can't be used again. (A player's own screen does this for their
@@ -1661,8 +1657,15 @@ public class PlayerManager : NetworkBehaviour
         if (!NetworkServer.active) return;
         if (card == null || !OwnedByCaller(card)) return;
         // Sending your own monster on the field to the Graveyard is a
-        // tribute: it pays for one 5+ star summon this turn.
-        if (CardOnField(card)) serverTributeCredit++;
+        // tribute: it pays for one 5+ star summon this turn. It leaves the
+        // field record at once, so the summon it pays for (which can arrive
+        // before the old monster has finished leaving the board) still finds
+        // its zone free.
+        if (CardOnField(card))
+        {
+            serverTributeCredit++;
+            serverCardsOnField.Remove(card.GetComponent<NetworkIdentity>().netId);
+        }
         RpcShowCard(card, "PlayerDestroyed", index);
     }
 
@@ -2259,12 +2262,24 @@ public class PlayerManager : NetworkBehaviour
         return true;
     }
 
+    const int MaxMonsterZones = 4;
+
+    // This player's monster cards on the field, as the server records them.
+    int ServerMonstersOnField()
+    {
+        int n = 0;
+        foreach (ThisCard c in FindObjectsOfType<ThisCard>())
+            if (OwnedByCaller(c.gameObject) && CardOnField(c.gameObject)) n++;
+        return n;
+    }
+
     string SummonProblem(ThisCard card, string tileName)
     {
         string turn = ServerTurnProblem();
         if (turn != null) return turn;
         if (card == null || !OwnedByCaller(card.gameObject)) return "not this player's monster card";
         if (card.beInGraveyard || serverCardsOnField.Contains(card.netId)) return "that card is already played";
+        if (ServerMonstersOnField() >= MaxMonsterZones) return "all " + MaxMonsterZones + " monster zones are full";
         bool treasurePickup = serverPickupSummons.Contains(card.netId);
         if (!treasurePickup && serverSummonsThisTurn >= 1) return "already summoned this turn";
         if (!treasurePickup && card.stars >= 5 && serverTributeCredit <= 0) return "a 5+ star monster needs a tribute";
@@ -2917,8 +2932,8 @@ public class PlayerManager : NetworkBehaviour
         foreach (Card c in CardDataBase.cardList)
             if (c.id > 0 && c.type == Type.Labyrinth) labyrinthPool.Add(new KeyValuePair<string, int>("Monster", c.id));
 
-        for (int i = 0; i < MagicDataBase.magicList.Count; i++)
-            if (MagicDataBase.magicList[i].magicType == MagicType.Labyrinth) labyrinthPool.Add(new KeyValuePair<string, int>("Magic", i));
+        foreach (Magic m in MagicDataBase.magicList)
+            if (m.id > 0 && m.magicType == MagicType.Labyrinth) labyrinthPool.Add(new KeyValuePair<string, int>("Magic", m.id));
 
         if (labyrinthPool.Count > 0)
         {

@@ -95,14 +95,8 @@ public class ThisMagic : NetworkBehaviour
             frame = canvas.GetComponent<Image>();
         }
 
-        if (thisId > 0 && thisId < MagicDataBase.magicList.Count)
-        {
-            thisMagic.Add(MagicDataBase.magicList[thisId]);
-        }
-        else
-        {
-            thisMagic.Add(MagicDataBase.magicList[0]);
-        }
+        Magic data = thisId > 0 ? MagicDataBase.GetMagic(thisId) : null;
+        thisMagic.Add(data ?? MagicDataBase.magicList[0]);
 
         canBeActivated = false;
         activated = false;
@@ -133,10 +127,11 @@ public class ThisMagic : NetworkBehaviour
 
         if (thisId != 0 && thisId != id)
         {
-            if (thisId < MagicDataBase.magicList.Count)
+            Magic data = MagicDataBase.GetMagic(thisId);
+            if (data != null)
             {
                 thisMagic.Clear();
-                thisMagic.Add(MagicDataBase.magicList[thisId]);
+                thisMagic.Add(data);
                 initialized = false;
             }
         }

@@ -77,11 +77,7 @@ public static class Decks
         return result;
     }
 
-    public static Action ActionData(int id)
-    {
-        foreach (Action a in ActionDataBase.actionList) if (a.id == id) return a;
-        return null;
-    }
+    public static Action ActionData(int id) => ActionDataBase.GetAction(id);
 
     public static string NameOf(int code)
     {

@@ -11,6 +11,15 @@ public class MagicDataBase : NetworkBehaviour
 
     public static List<Magic> magicList = new List<Magic>();
 
+    // Look cards up by id, never by list position: ids don't have to be
+    // consecutive. Returns null for an unknown id.
+    public static Magic GetMagic(int id)
+    {
+        foreach (Magic m in magicList)
+            if (m.id == id) return m;
+        return null;
+    }
+
     private void Start()
     {
         GameManager = GameObject.Find("GameManager").GetComponent<GameManager>();

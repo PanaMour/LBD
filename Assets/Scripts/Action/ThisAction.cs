@@ -77,10 +77,8 @@ public class ThisAction : NetworkBehaviour
 
     void Update()
     {
-        if (thisId >= 0 && thisId < ActionDataBase.actionList.Count)
-        {
-            thisCard[0] = ActionDataBase.actionList[thisId];
-        }
+        Action data = ActionDataBase.GetAction(thisId);
+        if (data != null) thisCard[0] = data;
 
         id = thisCard[0].id;
         cardName = thisCard[0].cardName;
