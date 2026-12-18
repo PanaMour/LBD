@@ -306,6 +306,7 @@ public class PlayerManager : NetworkBehaviour
         if (EnemyArea != null && EnemyArea.GetComponent<HandLayout>() == null) EnemyArea.AddComponent<HandLayout>();
         HoneyGround.Ensure(); // honey on the floor while Honey Snare is active
         DeckCounter.Ensure(); // "Deck: N" next to each LP icon
+        MatchStats.Ensure();  // the stats table on the match-end screen
         PlayerYard = GameObject.Find("PlayerYard");
         EnemyYard = GameObject.Find("EnemyYard");
 
@@ -425,6 +426,7 @@ public class PlayerManager : NetworkBehaviour
     [ClientRpc]
     void RpcDeckOut()
     {
+        MatchStats.DeckOut(hasAuthority);
         TurnBanner.ShowText(hasAuthority ? "YOU RAN OUT OF CARDS" : "OPPONENT RAN OUT OF CARDS", new Color(1f, 0.45f, 0.4f));
     }
 
@@ -1739,6 +1741,7 @@ public class PlayerManager : NetworkBehaviour
         }
         else if (type == "Played")
         {
+            MatchStats.CardPlayed(card, hasAuthority);
             if (card.GetComponent<ThisMagic>() != null) SoundFX.Play("spell");
             else if (card.GetComponent<ThisAction>() != null) SoundFX.Play("card_set", 0.7f);
             Transform targetSocket = null;
@@ -1815,6 +1818,7 @@ public class PlayerManager : NetworkBehaviour
         }
         else if (type == "OpponentDestroyed")
         {
+            MatchStats.CardToGraveyard(card, !hasAuthority);
             if (card.GetComponent<ThisCard>() != null)
             {
                 card.GetComponent<ThisCard>().beInGraveyard = true;
@@ -1833,6 +1837,7 @@ public class PlayerManager : NetworkBehaviour
         }
         else if (type == "PlayerDestroyed")
         {
+            MatchStats.CardToGraveyard(card, hasAuthority);
             if (card.GetComponent<ThisCard>() != null)
                 card.GetComponent<ThisCard>().beInGraveyard = true;
             if (card.GetComponent<ThisAction>() != null) card.GetComponent<ThisAction>().beInGraveyard = true;

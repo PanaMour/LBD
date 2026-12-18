@@ -20,6 +20,7 @@ public class TurnBanner : MonoBehaviour
 
     public static void Show(bool myTurn)
     {
+        MatchStats.TurnStarted();
         Show(myTurn ? "YOUR TURN" : "OPPONENT'S TURN", myTurn ? 86 : 64, myTurn ? MineColor : TheirsColor, myTurn ? "turn_yours" : "turn_theirs");
     }
 
