@@ -128,6 +128,87 @@ public static class Decks
         return n;
     }
 
+    // ---- share codes ----
+    //
+    // "LBD-" + URL-safe Base64 of: version, name length, name (UTF-8, at most
+    // 24 bytes), then 2 bytes per different card (kind: 2 bits, id: 10 bits,
+    // copies - 1: 2 bits), then a checksum byte that catches typos.
+
+    const string CodePrefix = "LBD-";
+    const byte CodeVersion = 1;
+
+    public static string ShareCode(string name, IList<int> deck)
+    {
+        var bytes = new List<byte> { CodeVersion };
+        byte[] nameBytes = System.Text.Encoding.UTF8.GetBytes(name ?? "");
+        int nameLength = Math.Min(nameBytes.Length, 24);
+        while (nameLength > 0 && nameLength < nameBytes.Length && (nameBytes[nameLength] & 0xC0) == 0x80) nameLength--; // don't cut a letter in half
+        bytes.Add((byte)nameLength);
+        for (int i = 0; i < nameLength; i++) bytes.Add(nameBytes[i]);
+
+        var counted = new List<int>();
+        foreach (int code in deck)
+        {
+            if (counted.Contains(code)) continue;
+            counted.Add(code);
+            int copies = Math.Min(Math.Max(CopiesOf(deck, code), 1), 4);
+            int packed = (KindOf(code) << 12) | ((IdOf(code) & 0x3FF) << 2) | (copies - 1);
+            bytes.Add((byte)(packed >> 8));
+            bytes.Add((byte)packed);
+        }
+        bytes.Add(Checksum(bytes, bytes.Count));
+        return CodePrefix + Convert.ToBase64String(bytes.ToArray()).TrimEnd('=').Replace('+', '-').Replace('/', '_');
+    }
+
+    // Reads a share code (it may sit inside other pasted text). Returns null,
+    // with a reason, if it isn't a valid code.
+    public static SavedDeck FromShareCode(string text, out string problem)
+    {
+        problem = "That isn't a deck code.";
+        if (string.IsNullOrEmpty(text)) return null;
+        var match = System.Text.RegularExpressions.Regex.Match(text, @"LBD-[A-Za-z0-9_\-]+");
+        if (!match.Success) return null;
+
+        byte[] bytes;
+        try
+        {
+            string b64 = match.Value.Substring(CodePrefix.Length).Replace('-', '+').Replace('_', '/');
+            while (b64.Length % 4 != 0) b64 += "=";
+            bytes = Convert.FromBase64String(b64);
+        }
+        catch (FormatException) { return null; }
+
+        problem = "That deck code is damaged. Copy it again.";
+        if (bytes.Length < 3 || bytes[bytes.Length - 1] != Checksum(bytes, bytes.Length - 1)) return null;
+        if (bytes[0] != CodeVersion) { problem = "That deck code is from a different version of LBD."; return null; }
+        int nameLength = bytes[1];
+        int cardsStart = 2 + nameLength, cardsEnd = bytes.Length - 1;
+        if (cardsStart > cardsEnd || (cardsEnd - cardsStart) % 2 != 0) return null;
+
+        var deck = new SavedDeck { name = System.Text.Encoding.UTF8.GetString(bytes, 2, nameLength).Trim() };
+        if (deck.name.Length == 0) deck.name = "Shared Deck";
+        for (int i = cardsStart; i < cardsEnd; i += 2)
+        {
+            int packed = (bytes[i] << 8) | bytes[i + 1];
+            int code = Code(packed >> 12, (packed >> 2) & 0x3FF), copies = (packed & 3) + 1;
+            if (!IsDeckable(code)) { problem = "That deck has a card this version of LBD doesn't know."; return null; }
+            if (copies > MaxCopies) { problem = "That deck has more than " + MaxCopies + " copies of a card."; return null; }
+            for (int c = 0; c < copies; c++) deck.cards.Add(code);
+        }
+        if (deck.cards.Count > MaxSize) { problem = "That deck has more than " + MaxSize + " cards."; return null; }
+        problem = null;
+        return deck;
+    }
+
+    static byte Checksum(List<byte> bytes, int count)
+    {
+        int sum = 0x5A;
+        for (int i = 0; i < count; i++) sum = (sum * 31 + bytes[i]) & 0xFF;
+        return (byte)sum;
+    }
+
+    static byte Checksum(byte[] bytes, int count) => Checksum(new List<byte>(bytes), count);
+
     // ---- saved decks (decks.json in the game's save folder) ----
 
     [Serializable] public class SavedDeck { public string name; public List<int> cards = new List<int>(); }

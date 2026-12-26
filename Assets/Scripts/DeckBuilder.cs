@@ -120,6 +120,12 @@ public class DeckBuilder : MonoBehaviour
             Place((RectTransform)filterButtons[i].transform, new Vector2(0f, 1f), new Vector2(40f + i * 165f, -185f), new Vector2(150f, 46f), new Vector2(0f, 1f));
         }
 
+        // share codes, after the filters
+        Button share = NewButton("Share Code", transform, ShareDeck, 24);
+        Place((RectTransform)share.transform, new Vector2(0f, 1f), new Vector2(720f, -185f), new Vector2(190f, 46f), new Vector2(0f, 1f));
+        Button paste = NewButton("Paste Code", transform, PasteDeck, 24);
+        Place((RectTransform)paste.transform, new Vector2(0f, 1f), new Vector2(925f, -185f), new Vector2(190f, 46f), new Vector2(0f, 1f));
+
         // card browser (left) and deck list (right)
         // card browser: fills everything left of the deck column, below the filters
         gridContent = NewScroll("Cards", new Vector2(0f, 0f), new Vector2(1f, 1f), new Vector2(40f, 30f), new Vector2(-690f, -250f), true);
@@ -293,6 +299,28 @@ public class DeckBuilder : MonoBehaviour
         Decks.Store(deck);
         deckIndex = Decks.SavedDecks.Count;
         Status("Copied. This copy is yours to change.", Dim);
+        Refresh();
+    }
+
+    // Copies this deck's code, ready to paste into a chat.
+    void ShareDeck()
+    {
+        if (Cards.Count == 0) { Status("This deck is empty: add some cards before sharing it.", Bad); return; }
+        GUIUtility.systemCopyBuffer = Decks.ShareCode(CurrentName, Cards);
+        Status("Deck code copied! Paste it to a friend; they press Paste Code to get this deck.", Good);
+    }
+
+    // Makes a new deck from a code the player copied.
+    void PasteDeck()
+    {
+        Decks.SavedDeck deck = Decks.FromShareCode(GUIUtility.systemCopyBuffer, out string problem);
+        if (deck == null) { Status(problem + " Copy a deck code (it starts with LBD-), then press Paste Code.", Bad); return; }
+        deck.name = UniqueName(deck.name);
+        deck.cards.Sort(CompareCards);
+        Decks.Store(deck);
+        deckIndex = Decks.SavedDecks.Count;
+        string legal = Decks.Problem(deck.cards);
+        Status("Added \"" + deck.name + "\" (" + deck.cards.Count + " cards)." + (legal == null ? " Press Use This Deck to play with it." : " " + legal), legal == null ? Good : Bad);
         Refresh();
     }
 
